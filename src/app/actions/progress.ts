@@ -94,7 +94,7 @@ async function checkAndAwardAchievements(
     depth: 0,
     limit: 500,
   })
-  const moduleBlockIds = moduleBlocks.docs.map((block) => String(block.id))
+  const moduleBlockIds = moduleBlocks.docs.map((block) => block.key).filter((key): key is string => !!key)
   const completedInModule = await prisma.userProgress.count({
     where: { userId, blockId: { in: moduleBlockIds }, status: 'COMPLETED' },
   })
@@ -131,7 +131,9 @@ async function checkAndAwardAchievements(
       depth: 0,
       limit: 1000,
     })
-    const courseBlockIds = courseBlocks.docs.map((block) => String(block.id))
+    const courseBlockIds = courseBlocks.docs
+      .map((block) => block.key)
+      .filter((key): key is string => !!key)
     const completedInCourse = await prisma.userProgress.count({
       where: { userId, blockId: { in: courseBlockIds }, status: 'COMPLETED' },
     })
@@ -148,7 +150,7 @@ export async function recordBlockProgressAction(
   input: ProgressActionInput,
 ): Promise<ProgressActionResult> {
   const session = await auth()
-  if (!session?.user?.id || (session.user.role !== 'STUDENT' && session.user.role !== 'TEACHER')) {
+  if (!session?.user?.id || !['STUDENT', 'TEACHER', 'ADMIN'].includes(session.user.role)) {
     return { ok: false, error: 'No autorizado' }
   }
   const userId = session.user.id
@@ -161,24 +163,19 @@ export async function recordBlockProgressAction(
   }
 
   const payload = await getPayload({ config })
-  let block: { id: string | number; blockData?: unknown; module?: unknown } | null = null
-  try {
-    block = (await payload.findByID({ collection: 'blocks', id: input.blockId, depth: 0 })) as unknown as {
-      id: string | number
-      blockData?: unknown
-      module?: unknown
-    }
-  } catch {
-    return {
-      ok: false,
-      error: 'El contenido del curso fue actualizado en el servidor. Por favor recarga la página (F5) para continuar.',
-    }
-  }
+  const block = (
+    await payload.find({
+      collection: 'blocks',
+      where: { key: { equals: input.blockId } },
+      depth: 0,
+      limit: 1,
+    })
+  ).docs[0] as { id: string | number; blockData?: unknown; module?: unknown } | undefined
 
   if (!block) {
     return {
       ok: false,
-      error: 'El bloque no fue encontrado. Por favor recarga la página (F5).',
+      error: 'El contenido del curso fue actualizado en el servidor. Por favor recarga la página (F5) para continuar.',
     }
   }
 

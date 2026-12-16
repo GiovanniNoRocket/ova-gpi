@@ -1,5 +1,6 @@
 import type { CollectionConfig } from 'payload'
 
+import { generateBlockKey } from '../lib/block-keys'
 import type { BlockType } from '../types/content-blocks'
 
 const blockTypes: BlockType[] = [
@@ -28,6 +29,21 @@ export const Blocks: CollectionConfig = {
     defaultColumns: ['type', 'order', 'module', 'updatedAt'],
   },
   fields: [
+    {
+      name: 'key',
+      type: 'text',
+      unique: true,
+      index: true,
+      admin: {
+        readOnly: true,
+        position: 'sidebar',
+        description:
+          'Identificador permanente del bloque. Se genera automáticamente y conserva el progreso de los estudiantes.',
+      },
+      hooks: {
+        beforeValidate: [({ value }) => (typeof value === 'string' && value ? value : generateBlockKey())],
+      },
+    },
     {
       name: 'type',
       type: 'select',

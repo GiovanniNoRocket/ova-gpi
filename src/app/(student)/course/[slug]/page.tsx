@@ -19,6 +19,7 @@ type ModuleDoc = {
 }
 type BlockDoc = {
   id: string | number
+  key: string
   type: BlockType
   order: number
   module: string | number
@@ -49,7 +50,7 @@ export default async function CoursePage({
     where: { userId_courseSlug: { userId: session.user.id, courseSlug: slug } },
   })
 
-  if (!enrollment && session.user.role === 'TEACHER') {
+  if (!enrollment && (session.user.role === 'TEACHER' || session.user.role === 'ADMIN')) {
     enrollment = await prisma.enrollment.create({
       data: {
         userId: session.user.id,
@@ -120,9 +121,9 @@ export default async function CoursePage({
         .filter((block) => String(block.module) === String(courseModule.id))
         .sort((a, b) => a.order - b.order)
         .map((block): CourseBlock => {
-          const progress = progressByBlockId.get(String(block.id))
+          const progress = progressByBlockId.get(block.key)
           return {
-            id: String(block.id),
+            id: block.key,
             type: block.type,
             order: block.order,
             blockData: block.blockData,

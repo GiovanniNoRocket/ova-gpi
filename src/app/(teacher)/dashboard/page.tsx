@@ -71,7 +71,7 @@ export default async function DashboardPage() {
       })
       totalBlocks = blocksResult.docs.length
       for (const block of blocksResult.docs) {
-        validBlockIds.add(String(block.id))
+        if (block.key) validBlockIds.add(block.key)
       }
     }
   }
