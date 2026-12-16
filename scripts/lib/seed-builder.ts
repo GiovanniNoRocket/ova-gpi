@@ -3,6 +3,7 @@ import { readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+import { BLOCK_KEY_PATTERN, generateBlockKey } from '../../src/lib/block-keys.ts'
 import { parseBlockData, type BlockType } from '../../src/types/content-blocks.ts'
 import { MODULE_INTROS } from './module-intros.ts'
 
@@ -20,12 +21,14 @@ export const COURSE = {
 }
 
 export type BlockSeed = {
+  /** Clave estable del bloque (ver src/lib/block-keys.ts). Se asigna automáticamente. */
+  key?: string
   type: BlockType
   order: number
   blockData: Record<string, unknown>
 }
 
-export type IntroBlockSeed = Omit<BlockSeed, 'order'>
+export type IntroBlockSeed = Omit<BlockSeed, 'order' | 'key'>
 
 export type ModuleSeed = {
   title: string
@@ -35,7 +38,7 @@ export type ModuleSeed = {
   blocks: BlockSeed[]
 }
 
-type CourseSeed = {
+export type CourseSeed = {
   course: typeof COURSE
   modules: ModuleSeed[]
 }
@@ -55,6 +58,39 @@ export function buildModule(meta: Omit<ModuleSeed, 'blocks'>, blocks: BlockSeed[
 }
 
 /**
+ * Asigna una clave estable a cada bloque que no la tenga. Si se indica el módulo
+ * anterior, reutiliza la clave del bloque que ocupaba la misma posición con el mismo
+ * tipo, para que regenerar un nivel no rompa el progreso de los estudiantes.
+ */
+export function assignBlockKeys(mod: ModuleSeed, previous?: ModuleSeed): ModuleSeed {
+  return {
+    ...mod,
+    blocks: mod.blocks.map((block, index) => {
+      const prev = previous?.blocks[index]
+      const key =
+        block.key ?? (prev?.key && prev.type === block.type ? prev.key : generateBlockKey())
+      return { key, type: block.type, order: block.order, blockData: block.blockData }
+    }),
+  }
+}
+
+/** Valida formato y unicidad global de las claves de bloque. */
+export function validateBlockKeys(modules: ModuleSeed[]) {
+  const seen = new Set<string>()
+  for (const mod of modules) {
+    for (const b of mod.blocks) {
+      if (!b.key || !BLOCK_KEY_PATTERN.test(b.key)) {
+        throw new Error(`Módulo ${mod.order}, bloque ${b.order}: clave inválida (${b.key})`)
+      }
+      if (seen.has(b.key)) {
+        throw new Error(`Módulo ${mod.order}, bloque ${b.order}: clave duplicada (${b.key})`)
+      }
+      seen.add(b.key)
+    }
+  }
+}
+
+/**
  * Fusiona los módulos generados con el seed existente: reemplaza solo los módulos
  * con el mismo `order`, conserva el resto intacto, ordena por `order` y valida todo.
  */
@@ -69,8 +105,12 @@ export async function mergeModulesIntoSeed(generated: ModuleSeed[], label: strin
     throw new Error(`${label}: hay módulos generados con el mismo order`)
   }
 
-  const preserved = currentSeed.modules.filter((m) => !generatedOrders.has(m.order))
-  const allModules = [...preserved, ...generated].sort((a, b) => a.order - b.order)
+  const previousByOrder = new Map(currentSeed.modules.map((m) => [m.order, m]))
+  const preserved = currentSeed.modules
+    .filter((m) => !generatedOrders.has(m.order))
+    .map((m) => assignBlockKeys(m))
+  const keyed = generated.map((m) => assignBlockKeys(m, previousByOrder.get(m.order)))
+  const allModules = [...preserved, ...keyed].sort((a, b) => a.order - b.order)
 
   console.log(`Validating all blocks across ${allModules.length} modules with Zod...`)
   let totalBlocks = 0
@@ -85,6 +125,7 @@ export async function mergeModulesIntoSeed(generated: ModuleSeed[], label: strin
       totalBlocks++
     }
   }
+  validateBlockKeys(allModules)
   console.log(`✓ All ${totalBlocks} blocks validated successfully against Zod schemas!`)
 
   const updated: CourseSeed = { course: COURSE, modules: allModules }

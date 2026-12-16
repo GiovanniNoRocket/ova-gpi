@@ -12,6 +12,7 @@
       "levelTitle": "Nivel 1: Comprensión del Proyecto Tecnológico",
       "blocks": [
         {
+          "key": "b-m1894ne4fu",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -20,6 +21,7 @@
           }
         },
         {
+          "key": "b-bd7zboko80",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -28,6 +30,7 @@
           }
         },
         {
+          "key": "b-n5n29rwqr4",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -36,6 +39,7 @@
           }
         },
         {
+          "key": "b-fqna3qx09x",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -44,6 +48,7 @@
           }
         },
         {
+          "key": "b-8ym2sjcpgs",
           "type": "TEXT",
           "order": 5,
           "blockData": {
@@ -52,6 +57,7 @@
           }
         },
         {
+          "key": "b-j6ggr9knej",
           "type": "SURVEY",
           "order": 6,
           "blockData": {
@@ -97,6 +103,7 @@
           }
         },
         {
+          "key": "b-13l70jaqn7",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -105,6 +112,7 @@
           }
         },
         {
+          "key": "b-stl34q0sny",
           "type": "QUIZ",
           "order": 8,
           "blockData": {
@@ -136,6 +144,7 @@
           }
         },
         {
+          "key": "b-xa7mtlhpq6",
           "type": "CLASSIFICATION",
           "order": 9,
           "blockData": {
@@ -182,6 +191,7 @@
           }
         },
         {
+          "key": "b-jtm8t7b3sm",
           "type": "VIDEO",
           "order": 10,
           "blockData": {
@@ -193,6 +203,7 @@
           }
         },
         {
+          "key": "b-ecuftiy2e6",
           "type": "TEXT",
           "order": 11,
           "blockData": {
@@ -201,6 +212,7 @@
           }
         },
         {
+          "key": "b-ggsbozu2kw",
           "type": "QUIZ",
           "order": 12,
           "blockData": {
@@ -232,6 +244,7 @@
           }
         },
         {
+          "key": "b-1m91hkchjt",
           "type": "VIDEO",
           "order": 13,
           "blockData": {
@@ -244,6 +257,7 @@
           }
         },
         {
+          "key": "b-69hfl9k3gn",
           "type": "TEXT",
           "order": 14,
           "blockData": {
@@ -252,6 +266,7 @@
           }
         },
         {
+          "key": "b-4dor8ee4w2",
           "type": "AI_PROMPT_LAB",
           "order": 15,
           "blockData": {
@@ -268,6 +283,7 @@
           }
         },
         {
+          "key": "b-5abjfz52dh",
           "type": "TEXT",
           "order": 16,
           "blockData": {
@@ -276,6 +292,7 @@
           }
         },
         {
+          "key": "b-gfo30jvvvh",
           "type": "VIDEO",
           "order": 17,
           "blockData": {
@@ -287,6 +304,7 @@
           }
         },
         {
+          "key": "b-hte5d3m7ml",
           "type": "TEXT",
           "order": 18,
           "blockData": {
@@ -295,6 +313,7 @@
           }
         },
         {
+          "key": "b-oldg1ah2z2",
           "type": "PROJECT_STEP",
           "order": 19,
           "blockData": {
@@ -316,6 +335,7 @@
           }
         },
         {
+          "key": "b-97reby97cf",
           "type": "AI_PROMPT_LAB",
           "order": 20,
           "blockData": {
@@ -331,6 +351,7 @@
           }
         },
         {
+          "key": "b-ynvntky6id",
           "type": "TEXT",
           "order": 21,
           "blockData": {
@@ -339,6 +360,7 @@
           }
         },
         {
+          "key": "b-im96b1jpz4",
           "type": "QUIZ",
           "order": 22,
           "blockData": {
@@ -370,6 +392,7 @@
           }
         },
         {
+          "key": "b-0jyfjt1ei4",
           "type": "SURVEY",
           "order": 23,
           "blockData": {
@@ -398,6 +421,7 @@
           }
         },
         {
+          "key": "b-0x14l74m88",
           "type": "SURVEY",
           "order": 24,
           "blockData": {
@@ -426,6 +450,7 @@
           }
         },
         {
+          "key": "b-xi8s7my1m8",
           "type": "SURVEY",
           "order": 25,
           "blockData": {
@@ -454,6 +479,7 @@
           }
         },
         {
+          "key": "b-cgfhgo7nff",
           "type": "SURVEY",
           "order": 26,
           "blockData": {
@@ -491,6 +517,7 @@
           }
         },
         {
+          "key": "b-4tolps5ki4",
           "type": "SCENARIO",
           "order": 27,
           "blockData": {
@@ -520,6 +547,7 @@
           }
         },
         {
+          "key": "b-713pnyfnnw",
           "type": "CHECKPOINT",
           "order": 28,
           "blockData": {
@@ -543,6 +571,7 @@
       "levelTitle": "Nivel 1: Comprensión del Proyecto Tecnológico",
       "blocks": [
         {
+          "key": "b-u6ztqfqake",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -551,6 +580,7 @@
           }
         },
         {
+          "key": "b-iu50k0m5wy",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -559,6 +589,7 @@
           }
         },
         {
+          "key": "b-92uneqizal",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -567,6 +598,7 @@
           }
         },
         {
+          "key": "b-yk0och7ppi",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -575,6 +607,7 @@
           }
         },
         {
+          "key": "b-wivnkr4hvx",
           "type": "QUIZ",
           "order": 5,
           "blockData": {
@@ -606,6 +639,7 @@
           }
         },
         {
+          "key": "b-6k4dkxxkks",
           "type": "PROJECT_STEP",
           "order": 6,
           "blockData": {
@@ -632,6 +666,7 @@
           }
         },
         {
+          "key": "b-evg4xpygen",
           "type": "AI_PROMPT_LAB",
           "order": 7,
           "blockData": {
@@ -646,6 +681,7 @@
           }
         },
         {
+          "key": "b-3hxlq4ud1h",
           "type": "TEXT",
           "order": 8,
           "blockData": {
@@ -654,6 +690,7 @@
           }
         },
         {
+          "key": "b-46k5jqsw9x",
           "type": "CLASSIFICATION",
           "order": 9,
           "blockData": {
@@ -690,6 +727,7 @@
           }
         },
         {
+          "key": "b-5gup80801r",
           "type": "PROJECT_STEP",
           "order": 10,
           "blockData": {
@@ -727,6 +765,7 @@
           }
         },
         {
+          "key": "b-7nkaouprji",
           "type": "TEXT",
           "order": 11,
           "blockData": {
@@ -735,6 +774,7 @@
           }
         },
         {
+          "key": "b-vq9cal968a",
           "type": "PROJECT_STEP",
           "order": 12,
           "blockData": {
@@ -757,6 +797,7 @@
           }
         },
         {
+          "key": "b-4sarlyvah1",
           "type": "CHECKPOINT",
           "order": 13,
           "blockData": {
@@ -779,6 +820,7 @@
       "levelTitle": "Nivel 1: Comprensión del Proyecto Tecnológico",
       "blocks": [
         {
+          "key": "b-t3ypoclexv",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -787,6 +829,7 @@
           }
         },
         {
+          "key": "b-a5t85xi6c7",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -795,6 +838,7 @@
           }
         },
         {
+          "key": "b-jxecehbvdo",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -803,6 +847,7 @@
           }
         },
         {
+          "key": "b-sjfyuxt2ql",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -811,6 +856,7 @@
           }
         },
         {
+          "key": "b-6zzhn1n2ly",
           "type": "CLASSIFICATION",
           "order": 5,
           "blockData": {
@@ -857,6 +903,7 @@
           }
         },
         {
+          "key": "b-93qlf5a5a9",
           "type": "TEXT",
           "order": 6,
           "blockData": {
@@ -865,6 +912,7 @@
           }
         },
         {
+          "key": "b-3o9bkpxqp7",
           "type": "PROJECT_STEP",
           "order": 7,
           "blockData": {
@@ -911,6 +959,7 @@
           }
         },
         {
+          "key": "b-cywg3nycsu",
           "type": "CHECKPOINT",
           "order": 8,
           "blockData": {
@@ -933,6 +982,7 @@
       "levelTitle": "Nivel 1: Comprensión del Proyecto Tecnológico",
       "blocks": [
         {
+          "key": "b-5g4vdc03bv",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -941,6 +991,7 @@
           }
         },
         {
+          "key": "b-s7kqa8njtm",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -949,6 +1000,7 @@
           }
         },
         {
+          "key": "b-zenn38i63u",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -957,6 +1009,7 @@
           }
         },
         {
+          "key": "b-yfo0ear0f6",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -965,6 +1018,7 @@
           }
         },
         {
+          "key": "b-1l6rpngexh",
           "type": "QUIZ",
           "order": 5,
           "blockData": {
@@ -996,6 +1050,7 @@
           }
         },
         {
+          "key": "b-q66jjpofwz",
           "type": "CLASSIFICATION",
           "order": 6,
           "blockData": {
@@ -1033,6 +1088,7 @@
           }
         },
         {
+          "key": "b-u2nlk1r7uw",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -1041,6 +1097,7 @@
           }
         },
         {
+          "key": "b-885lk2bljb",
           "type": "PROJECT_STEP",
           "order": 8,
           "blockData": {
@@ -1082,6 +1139,7 @@
           }
         },
         {
+          "key": "b-v4x8sva1k6",
           "type": "CHECKPOINT",
           "order": 9,
           "blockData": {
@@ -1104,6 +1162,7 @@
       "levelTitle": "Nivel 1: Comprensión del Proyecto Tecnológico",
       "blocks": [
         {
+          "key": "b-ee9j7k9j50",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -1112,6 +1171,7 @@
           }
         },
         {
+          "key": "b-7xw4jq61fw",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -1120,6 +1180,7 @@
           }
         },
         {
+          "key": "b-io3y146nyg",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -1128,6 +1189,7 @@
           }
         },
         {
+          "key": "b-yhsojkwf2t",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -1136,6 +1198,7 @@
           }
         },
         {
+          "key": "b-eli0pgma50",
           "type": "MINIGAME",
           "order": 5,
           "blockData": {
@@ -1274,6 +1337,7 @@
           }
         },
         {
+          "key": "b-4i2hhe3ut6",
           "type": "MINIGAME",
           "order": 6,
           "blockData": {
@@ -1345,6 +1409,7 @@
           }
         },
         {
+          "key": "b-upbvi6dyav",
           "type": "PROJECT_STEP",
           "order": 7,
           "blockData": {
@@ -1388,6 +1453,7 @@
           }
         },
         {
+          "key": "b-vkaqk3mwda",
           "type": "CHECKPOINT",
           "order": 8,
           "blockData": {
@@ -1402,6 +1468,7 @@
           }
         },
         {
+          "key": "b-p08ohj9l2s",
           "type": "EXAM",
           "order": 9,
           "blockData": {
@@ -2025,6 +2092,7 @@
       "levelTitle": "Nivel 2: Formulación y planeación",
       "blocks": [
         {
+          "key": "b-pls8x5a5yf",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -2033,6 +2101,7 @@
           }
         },
         {
+          "key": "b-sx5b2spykz",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -2041,6 +2110,7 @@
           }
         },
         {
+          "key": "b-lzk4yajvy0",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -2049,6 +2119,7 @@
           }
         },
         {
+          "key": "b-2fjphbob3c",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -2057,6 +2128,7 @@
           }
         },
         {
+          "key": "b-hwbei8a4xg",
           "type": "QUIZ",
           "order": 5,
           "blockData": {
@@ -2088,6 +2160,7 @@
           }
         },
         {
+          "key": "b-y47lleupl6",
           "type": "PROJECT_STEP",
           "order": 6,
           "blockData": {
@@ -2119,6 +2192,7 @@
           }
         },
         {
+          "key": "b-1h4d8s22l2",
           "type": "AI_PROMPT_LAB",
           "order": 7,
           "blockData": {
@@ -2135,6 +2209,7 @@
           }
         },
         {
+          "key": "b-xlhbudntk7",
           "type": "TEXT",
           "order": 8,
           "blockData": {
@@ -2143,6 +2218,7 @@
           }
         },
         {
+          "key": "b-jxxzua2oht",
           "type": "QUIZ",
           "order": 9,
           "blockData": {
@@ -2174,6 +2250,7 @@
           }
         },
         {
+          "key": "b-p2wo0srhxv",
           "type": "PROJECT_STEP",
           "order": 10,
           "blockData": {
@@ -2204,6 +2281,7 @@
           }
         },
         {
+          "key": "b-y333ie2rhr",
           "type": "AI_PROMPT_LAB",
           "order": 11,
           "blockData": {
@@ -2219,6 +2297,7 @@
           }
         },
         {
+          "key": "b-3ypne411x9",
           "type": "TEXT",
           "order": 12,
           "blockData": {
@@ -2227,6 +2306,7 @@
           }
         },
         {
+          "key": "b-gxiwuk4x8t",
           "type": "CLASSIFICATION",
           "order": 13,
           "blockData": {
@@ -2264,6 +2344,7 @@
           }
         },
         {
+          "key": "b-s0i65izofx",
           "type": "PROJECT_STEP",
           "order": 14,
           "blockData": {
@@ -2300,6 +2381,7 @@
           }
         },
         {
+          "key": "b-q5ppxx6dj9",
           "type": "TEXT",
           "order": 15,
           "blockData": {
@@ -2308,6 +2390,7 @@
           }
         },
         {
+          "key": "b-5n1zl2ccxy",
           "type": "QUIZ",
           "order": 16,
           "blockData": {
@@ -2339,6 +2422,7 @@
           }
         },
         {
+          "key": "b-pxdfphfvvy",
           "type": "PROJECT_STEP",
           "order": 17,
           "blockData": {
@@ -2369,6 +2453,7 @@
           }
         },
         {
+          "key": "b-lccshyk4nl",
           "type": "TEXT",
           "order": 18,
           "blockData": {
@@ -2377,6 +2462,7 @@
           }
         },
         {
+          "key": "b-g1l0y7t35d",
           "type": "PROJECT_STEP",
           "order": 19,
           "blockData": {
@@ -2419,6 +2505,7 @@
           }
         },
         {
+          "key": "b-21du17m53r",
           "type": "TEXT",
           "order": 20,
           "blockData": {
@@ -2427,6 +2514,7 @@
           }
         },
         {
+          "key": "b-j8b0ehkic2",
           "type": "SCENARIO",
           "order": 21,
           "blockData": {
@@ -2456,6 +2544,7 @@
           }
         },
         {
+          "key": "b-3ejvcwbrxw",
           "type": "PROJECT_STEP",
           "order": 22,
           "blockData": {
@@ -2486,6 +2575,7 @@
           }
         },
         {
+          "key": "b-2shwye79q7",
           "type": "TEXT",
           "order": 23,
           "blockData": {
@@ -2494,6 +2584,7 @@
           }
         },
         {
+          "key": "b-8q9hkj3msi",
           "type": "QUIZ",
           "order": 24,
           "blockData": {
@@ -2525,6 +2616,7 @@
           }
         },
         {
+          "key": "b-vetiif45zm",
           "type": "QUIZ",
           "order": 25,
           "blockData": {
@@ -2556,6 +2648,7 @@
           }
         },
         {
+          "key": "b-1kt6hog9us",
           "type": "PROJECT_STEP",
           "order": 26,
           "blockData": {
@@ -2594,6 +2687,7 @@
           }
         },
         {
+          "key": "b-r6md1a02j6",
           "type": "TEXT",
           "order": 27,
           "blockData": {
@@ -2602,6 +2696,7 @@
           }
         },
         {
+          "key": "b-cfia1odr4v",
           "type": "PROJECT_STEP",
           "order": 28,
           "blockData": {
@@ -2650,6 +2745,7 @@
           }
         },
         {
+          "key": "b-tdbrk0yyko",
           "type": "TEXT",
           "order": 29,
           "blockData": {
@@ -2658,6 +2754,7 @@
           }
         },
         {
+          "key": "b-iuhmr0gr9u",
           "type": "CLASSIFICATION",
           "order": 30,
           "blockData": {
@@ -2693,6 +2790,7 @@
           }
         },
         {
+          "key": "b-21e9zv78si",
           "type": "PROJECT_STEP",
           "order": 31,
           "blockData": {
@@ -2729,6 +2827,7 @@
           }
         },
         {
+          "key": "b-6ejh9cb9dm",
           "type": "EXAM",
           "order": 32,
           "blockData": {
@@ -2992,6 +3091,7 @@
       "levelTitle": "Nivel 2: Formulación y planeación",
       "blocks": [
         {
+          "key": "b-425bfgjdd7",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -3000,6 +3100,7 @@
           }
         },
         {
+          "key": "b-7fc78gffi5",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -3008,6 +3109,7 @@
           }
         },
         {
+          "key": "b-32j1sxpqkz",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -3016,6 +3118,7 @@
           }
         },
         {
+          "key": "b-eesvjx1ohz",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -3024,6 +3127,7 @@
           }
         },
         {
+          "key": "b-3dkce5rxk0",
           "type": "QUIZ",
           "order": 5,
           "blockData": {
@@ -3055,6 +3159,7 @@
           }
         },
         {
+          "key": "b-nypfbzwnlb",
           "type": "PROJECT_STEP",
           "order": 6,
           "blockData": {
@@ -3091,6 +3196,7 @@
           }
         },
         {
+          "key": "b-tn403si45k",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -3099,6 +3205,7 @@
           }
         },
         {
+          "key": "b-vsspd7vln4",
           "type": "QUIZ",
           "order": 8,
           "blockData": {
@@ -3130,6 +3237,7 @@
           }
         },
         {
+          "key": "b-gt7v4qariy",
           "type": "PROJECT_STEP",
           "order": 9,
           "blockData": {
@@ -3154,6 +3262,7 @@
           }
         },
         {
+          "key": "b-rtkc3swxtu",
           "type": "TEXT",
           "order": 10,
           "blockData": {
@@ -3162,6 +3271,7 @@
           }
         },
         {
+          "key": "b-bh9kh1rvrk",
           "type": "QUIZ",
           "order": 11,
           "blockData": {
@@ -3193,6 +3303,7 @@
           }
         },
         {
+          "key": "b-pdqaf50wir",
           "type": "QUIZ",
           "order": 12,
           "blockData": {
@@ -3224,6 +3335,7 @@
           }
         },
         {
+          "key": "b-vf1ksi7cqz",
           "type": "PROJECT_STEP",
           "order": 13,
           "blockData": {
@@ -3260,6 +3372,7 @@
           }
         },
         {
+          "key": "b-0yozcaex3h",
           "type": "TEXT",
           "order": 14,
           "blockData": {
@@ -3268,6 +3381,7 @@
           }
         },
         {
+          "key": "b-qhv0069dqm",
           "type": "QUIZ",
           "order": 15,
           "blockData": {
@@ -3299,6 +3413,7 @@
           }
         },
         {
+          "key": "b-o4h2d0r7eq",
           "type": "PROJECT_STEP",
           "order": 16,
           "blockData": {
@@ -3335,6 +3450,7 @@
           }
         },
         {
+          "key": "b-owcapenrbb",
           "type": "TEXT",
           "order": 17,
           "blockData": {
@@ -3343,6 +3459,7 @@
           }
         },
         {
+          "key": "b-rm3sv7gnjv",
           "type": "QUIZ",
           "order": 18,
           "blockData": {
@@ -3374,6 +3491,7 @@
           }
         },
         {
+          "key": "b-iqjfxhemj7",
           "type": "PROJECT_STEP",
           "order": 19,
           "blockData": {
@@ -3404,6 +3522,7 @@
           }
         },
         {
+          "key": "b-rymcytjx9i",
           "type": "EXAM",
           "order": 20,
           "blockData": {
@@ -3523,6 +3642,7 @@
       "levelTitle": "Nivel 2: Formulación y planeación",
       "blocks": [
         {
+          "key": "b-5lq818cyt7",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -3531,6 +3651,7 @@
           }
         },
         {
+          "key": "b-q1a7kzz30f",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -3539,6 +3660,7 @@
           }
         },
         {
+          "key": "b-vf40gjwnp8",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -3547,6 +3669,7 @@
           }
         },
         {
+          "key": "b-zw6zrv88oj",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -3555,6 +3678,7 @@
           }
         },
         {
+          "key": "b-uf7vfc0ggp",
           "type": "QUIZ",
           "order": 5,
           "blockData": {
@@ -3586,6 +3710,7 @@
           }
         },
         {
+          "key": "b-6vl0ht2im6",
           "type": "PROJECT_STEP",
           "order": 6,
           "blockData": {
@@ -3616,6 +3741,7 @@
           }
         },
         {
+          "key": "b-xvk8j6ewgg",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -3624,6 +3750,7 @@
           }
         },
         {
+          "key": "b-3cr09cwxur",
           "type": "QUIZ",
           "order": 8,
           "blockData": {
@@ -3655,6 +3782,7 @@
           }
         },
         {
+          "key": "b-7z40u8ohtm",
           "type": "PROJECT_STEP",
           "order": 9,
           "blockData": {
@@ -3685,6 +3813,7 @@
           }
         },
         {
+          "key": "b-sy6jk9q9d7",
           "type": "TEXT",
           "order": 10,
           "blockData": {
@@ -3693,6 +3822,7 @@
           }
         },
         {
+          "key": "b-umcubsaa8s",
           "type": "QUIZ",
           "order": 11,
           "blockData": {
@@ -3724,6 +3854,7 @@
           }
         },
         {
+          "key": "b-ab5e11rc0g",
           "type": "PROJECT_STEP",
           "order": 12,
           "blockData": {
@@ -3754,6 +3885,7 @@
           }
         },
         {
+          "key": "b-nu1k59tytp",
           "type": "TEXT",
           "order": 13,
           "blockData": {
@@ -3762,6 +3894,7 @@
           }
         },
         {
+          "key": "b-xmws6qm0pl",
           "type": "CLASSIFICATION",
           "order": 14,
           "blockData": {
@@ -3809,6 +3942,7 @@
           }
         },
         {
+          "key": "b-r447kffbok",
           "type": "PROJECT_STEP",
           "order": 15,
           "blockData": {
@@ -3839,6 +3973,7 @@
           }
         },
         {
+          "key": "b-sy7vwjwf1n",
           "type": "TEXT",
           "order": 16,
           "blockData": {
@@ -3847,6 +3982,7 @@
           }
         },
         {
+          "key": "b-kmfvi5cegs",
           "type": "QUIZ",
           "order": 17,
           "blockData": {
@@ -3878,6 +4014,7 @@
           }
         },
         {
+          "key": "b-airgldmu3a",
           "type": "QUIZ",
           "order": 18,
           "blockData": {
@@ -3909,6 +4046,7 @@
           }
         },
         {
+          "key": "b-dkar5b5ixk",
           "type": "PROJECT_STEP",
           "order": 19,
           "blockData": {
@@ -3945,6 +4083,7 @@
           }
         },
         {
+          "key": "b-uqf88equy0",
           "type": "EXAM",
           "order": 20,
           "blockData": {
@@ -4055,6 +4194,7 @@
           }
         },
         {
+          "key": "b-oghrjjdmap",
           "type": "CHECKPOINT",
           "order": 21,
           "blockData": {
@@ -4079,6 +4219,7 @@
       "levelTitle": "Nivel 2: Formulación y planeación",
       "blocks": [
         {
+          "key": "b-w1rspozhf5",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -4087,6 +4228,7 @@
           }
         },
         {
+          "key": "b-4w10deq623",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -4095,6 +4237,7 @@
           }
         },
         {
+          "key": "b-z7sjaytir8",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -4103,6 +4246,7 @@
           }
         },
         {
+          "key": "b-mnm60ud2nm",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -4111,6 +4255,7 @@
           }
         },
         {
+          "key": "b-3fonpc0rz0",
           "type": "CLASSIFICATION",
           "order": 5,
           "blockData": {
@@ -4157,6 +4302,7 @@
           }
         },
         {
+          "key": "b-exn8ttbbr8",
           "type": "PROJECT_STEP",
           "order": 6,
           "blockData": {
@@ -4192,6 +4338,7 @@
           }
         },
         {
+          "key": "b-j5zvjgh8ne",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -4200,6 +4347,7 @@
           }
         },
         {
+          "key": "b-3ykz1sgb2d",
           "type": "TEXT",
           "order": 8,
           "blockData": {
@@ -4208,6 +4356,7 @@
           }
         },
         {
+          "key": "b-gj6prc1etg",
           "type": "QUIZ",
           "order": 9,
           "blockData": {
@@ -4239,6 +4388,7 @@
           }
         },
         {
+          "key": "b-asugsdss16",
           "type": "PROJECT_STEP",
           "order": 10,
           "blockData": {
@@ -4274,6 +4424,7 @@
           }
         },
         {
+          "key": "b-ej8zdxoki6",
           "type": "TEXT",
           "order": 11,
           "blockData": {
@@ -4282,6 +4433,7 @@
           }
         },
         {
+          "key": "b-3l73xyv3ev",
           "type": "QUIZ",
           "order": 12,
           "blockData": {
@@ -4313,6 +4465,7 @@
           }
         },
         {
+          "key": "b-ez9t0imx78",
           "type": "AI_PROMPT_LAB",
           "order": 13,
           "blockData": {
@@ -4328,6 +4481,7 @@
           }
         },
         {
+          "key": "b-ujkou2o2a0",
           "type": "TEXT",
           "order": 14,
           "blockData": {
@@ -4336,6 +4490,7 @@
           }
         },
         {
+          "key": "b-i0e1vpnzvt",
           "type": "QUIZ",
           "order": 15,
           "blockData": {
@@ -4367,6 +4522,7 @@
           }
         },
         {
+          "key": "b-3e183c01yo",
           "type": "TEXT",
           "order": 16,
           "blockData": {
@@ -4375,6 +4531,7 @@
           }
         },
         {
+          "key": "b-2jrstvkts7",
           "type": "PROJECT_STEP",
           "order": 17,
           "blockData": {
@@ -4410,6 +4567,7 @@
           }
         },
         {
+          "key": "b-7x1d89p1yg",
           "type": "TEXT",
           "order": 18,
           "blockData": {
@@ -4418,6 +4576,7 @@
           }
         },
         {
+          "key": "b-c0jjve2ncp",
           "type": "QUIZ",
           "order": 19,
           "blockData": {
@@ -4449,6 +4608,7 @@
           }
         },
         {
+          "key": "b-0upowsto9s",
           "type": "PROJECT_STEP",
           "order": 20,
           "blockData": {
@@ -4484,6 +4644,7 @@
           }
         },
         {
+          "key": "b-2hvj5iqg8j",
           "type": "TEXT",
           "order": 21,
           "blockData": {
@@ -4492,6 +4653,7 @@
           }
         },
         {
+          "key": "b-2y80rhhzxl",
           "type": "TEXT",
           "order": 22,
           "blockData": {
@@ -4500,6 +4662,7 @@
           }
         },
         {
+          "key": "b-5n6xl1ghy9",
           "type": "QUIZ",
           "order": 23,
           "blockData": {
@@ -4531,6 +4694,7 @@
           }
         },
         {
+          "key": "b-dip8cwn49d",
           "type": "PROJECT_STEP",
           "order": 24,
           "blockData": {
@@ -4566,6 +4730,7 @@
           }
         },
         {
+          "key": "b-0n1y3h3u2t",
           "type": "TEXT",
           "order": 25,
           "blockData": {
@@ -4574,6 +4739,7 @@
           }
         },
         {
+          "key": "b-jw589z3gub",
           "type": "CHECKPOINT",
           "order": 26,
           "blockData": {
@@ -4593,6 +4759,7 @@
           }
         },
         {
+          "key": "b-k1i6ond9tb",
           "type": "EXAM",
           "order": 27,
           "blockData": {
@@ -4703,6 +4870,7 @@
           }
         },
         {
+          "key": "b-9xjhzyukjm",
           "type": "TEXT",
           "order": 28,
           "blockData": {
@@ -4711,6 +4879,7 @@
           }
         },
         {
+          "key": "b-vvznwwpv6n",
           "type": "EXAM",
           "order": 29,
           "blockData": {
@@ -5359,6 +5528,7 @@
       "levelTitle": "Nivel 3: Ejecución, seguimiento y cierre",
       "blocks": [
         {
+          "key": "b-dmfkjp60ne",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -5367,6 +5537,7 @@
           }
         },
         {
+          "key": "b-e6kl7s4nhx",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -5375,6 +5546,7 @@
           }
         },
         {
+          "key": "b-mlcibr2an5",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -5383,6 +5555,7 @@
           }
         },
         {
+          "key": "b-2m987qqzkx",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -5391,6 +5564,7 @@
           }
         },
         {
+          "key": "b-s5ah6s1kns",
           "type": "QUIZ",
           "order": 5,
           "blockData": {
@@ -5422,6 +5596,7 @@
           }
         },
         {
+          "key": "b-lh1uckfdby",
           "type": "AI_PROMPT_LAB",
           "order": 6,
           "blockData": {
@@ -5437,6 +5612,7 @@
           }
         },
         {
+          "key": "b-00lfn3hjxo",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -5445,6 +5621,7 @@
           }
         },
         {
+          "key": "b-ne2nt110ld",
           "type": "QUIZ",
           "order": 8,
           "blockData": {
@@ -5476,6 +5653,7 @@
           }
         },
         {
+          "key": "b-abicx4qvjt",
           "type": "AI_PROMPT_LAB",
           "order": 9,
           "blockData": {
@@ -5491,6 +5669,7 @@
           }
         },
         {
+          "key": "b-m57ah9xnm3",
           "type": "TEXT",
           "order": 10,
           "blockData": {
@@ -5499,6 +5678,7 @@
           }
         },
         {
+          "key": "b-luffb9rz1y",
           "type": "QUIZ",
           "order": 11,
           "blockData": {
@@ -5530,6 +5710,7 @@
           }
         },
         {
+          "key": "b-ug3wsgwmbc",
           "type": "AI_PROMPT_LAB",
           "order": 12,
           "blockData": {
@@ -5545,6 +5726,7 @@
           }
         },
         {
+          "key": "b-ddpihdwkyg",
           "type": "TEXT",
           "order": 13,
           "blockData": {
@@ -5553,6 +5735,7 @@
           }
         },
         {
+          "key": "b-o26u89faon",
           "type": "CLASSIFICATION",
           "order": 14,
           "blockData": {
@@ -5591,6 +5774,7 @@
           }
         },
         {
+          "key": "b-4yfvmbs714",
           "type": "AI_PROMPT_LAB",
           "order": 15,
           "blockData": {
@@ -5606,6 +5790,7 @@
           }
         },
         {
+          "key": "b-wm7vimmrc7",
           "type": "TEXT",
           "order": 16,
           "blockData": {
@@ -5614,6 +5799,7 @@
           }
         },
         {
+          "key": "b-aw7w579h76",
           "type": "CLASSIFICATION",
           "order": 17,
           "blockData": {
@@ -5664,6 +5850,7 @@
           }
         },
         {
+          "key": "b-mtk1quhct7",
           "type": "AI_PROMPT_LAB",
           "order": 18,
           "blockData": {
@@ -5679,6 +5866,7 @@
           }
         },
         {
+          "key": "b-ytbesadyva",
           "type": "TEXT",
           "order": 19,
           "blockData": {
@@ -5687,6 +5875,7 @@
           }
         },
         {
+          "key": "b-wmvo1i379j",
           "type": "CLASSIFICATION",
           "order": 20,
           "blockData": {
@@ -5719,6 +5908,7 @@
           }
         },
         {
+          "key": "b-i1f2hxx16r",
           "type": "AI_PROMPT_LAB",
           "order": 21,
           "blockData": {
@@ -5734,6 +5924,7 @@
           }
         },
         {
+          "key": "b-felyfrclq1",
           "type": "TEXT",
           "order": 22,
           "blockData": {
@@ -5742,6 +5933,7 @@
           }
         },
         {
+          "key": "b-bvcgh7g7mo",
           "type": "CLASSIFICATION",
           "order": 23,
           "blockData": {
@@ -5780,6 +5972,7 @@
           }
         },
         {
+          "key": "b-57fd7aikkp",
           "type": "AI_PROMPT_LAB",
           "order": 24,
           "blockData": {
@@ -5795,6 +5988,7 @@
           }
         },
         {
+          "key": "b-urf0od04hv",
           "type": "TEXT",
           "order": 25,
           "blockData": {
@@ -5803,6 +5997,7 @@
           }
         },
         {
+          "key": "b-c1y5773579",
           "type": "QUIZ",
           "order": 26,
           "blockData": {
@@ -5834,6 +6029,7 @@
           }
         },
         {
+          "key": "b-a1zkymdl47",
           "type": "AI_PROMPT_LAB",
           "order": 27,
           "blockData": {
@@ -5849,6 +6045,7 @@
           }
         },
         {
+          "key": "b-8b10u4vyel",
           "type": "TEXT",
           "order": 28,
           "blockData": {
@@ -5857,6 +6054,7 @@
           }
         },
         {
+          "key": "b-qdcb8joiua",
           "type": "CLASSIFICATION",
           "order": 29,
           "blockData": {
@@ -5904,6 +6102,7 @@
           }
         },
         {
+          "key": "b-3b5baxltnr",
           "type": "AI_PROMPT_LAB",
           "order": 30,
           "blockData": {
@@ -5919,6 +6118,7 @@
           }
         },
         {
+          "key": "b-utbf57h5r2",
           "type": "TEXT",
           "order": 31,
           "blockData": {
@@ -5927,6 +6127,7 @@
           }
         },
         {
+          "key": "b-z5me8mqs57",
           "type": "QUIZ",
           "order": 32,
           "blockData": {
@@ -5958,6 +6159,7 @@
           }
         },
         {
+          "key": "b-9t91fdzz1v",
           "type": "AI_PROMPT_LAB",
           "order": 33,
           "blockData": {
@@ -5973,6 +6175,7 @@
           }
         },
         {
+          "key": "b-uyazh8q0g9",
           "type": "TEXT",
           "order": 34,
           "blockData": {
@@ -5981,6 +6184,7 @@
           }
         },
         {
+          "key": "b-43onweduxd",
           "type": "CLASSIFICATION",
           "order": 35,
           "blockData": {
@@ -6013,6 +6217,7 @@
           }
         },
         {
+          "key": "b-0fezijspuv",
           "type": "AI_PROMPT_LAB",
           "order": 36,
           "blockData": {
@@ -6028,6 +6233,7 @@
           }
         },
         {
+          "key": "b-p3re3z8vx0",
           "type": "TEXT",
           "order": 37,
           "blockData": {
@@ -6036,6 +6242,7 @@
           }
         },
         {
+          "key": "b-3lwiprrg5o",
           "type": "QUIZ",
           "order": 38,
           "blockData": {
@@ -6067,6 +6274,7 @@
           }
         },
         {
+          "key": "b-nwhybsz99f",
           "type": "AI_PROMPT_LAB",
           "order": 39,
           "blockData": {
@@ -6082,6 +6290,7 @@
           }
         },
         {
+          "key": "b-a9ccpihpt4",
           "type": "TEXT",
           "order": 40,
           "blockData": {
@@ -6090,6 +6299,7 @@
           }
         },
         {
+          "key": "b-jhrjgjfz7f",
           "type": "QUIZ",
           "order": 41,
           "blockData": {
@@ -6121,6 +6331,7 @@
           }
         },
         {
+          "key": "b-8c4qgh72sh",
           "type": "AI_PROMPT_LAB",
           "order": 42,
           "blockData": {
@@ -6136,6 +6347,7 @@
           }
         },
         {
+          "key": "b-zl3ywv8218",
           "type": "TEXT",
           "order": 43,
           "blockData": {
@@ -6144,6 +6356,7 @@
           }
         },
         {
+          "key": "b-tyo0vc5g4e",
           "type": "QUIZ",
           "order": 44,
           "blockData": {
@@ -6175,6 +6388,7 @@
           }
         },
         {
+          "key": "b-t6mdw9ten9",
           "type": "AI_PROMPT_LAB",
           "order": 45,
           "blockData": {
@@ -6190,6 +6404,7 @@
           }
         },
         {
+          "key": "b-kcnok12ywr",
           "type": "TEXT",
           "order": 46,
           "blockData": {
@@ -6198,6 +6413,7 @@
           }
         },
         {
+          "key": "b-a0cb7a8b74",
           "type": "CLASSIFICATION",
           "order": 47,
           "blockData": {
@@ -6244,6 +6460,7 @@
           }
         },
         {
+          "key": "b-psw5u6quoi",
           "type": "AI_PROMPT_LAB",
           "order": 48,
           "blockData": {
@@ -6259,6 +6476,7 @@
           }
         },
         {
+          "key": "b-2itzhozlbo",
           "type": "TEXT",
           "order": 49,
           "blockData": {
@@ -6267,6 +6485,7 @@
           }
         },
         {
+          "key": "b-o6oumzkg8q",
           "type": "CLASSIFICATION",
           "order": 50,
           "blockData": {
@@ -6305,6 +6524,7 @@
           }
         },
         {
+          "key": "b-2zytcvu37t",
           "type": "AI_PROMPT_LAB",
           "order": 51,
           "blockData": {
@@ -6320,6 +6540,7 @@
           }
         },
         {
+          "key": "b-xps2wmsmmb",
           "type": "TEXT",
           "order": 52,
           "blockData": {
@@ -6328,6 +6549,7 @@
           }
         },
         {
+          "key": "b-8wsw65hass",
           "type": "QUIZ",
           "order": 53,
           "blockData": {
@@ -6359,6 +6581,7 @@
           }
         },
         {
+          "key": "b-b24n6r0gmo",
           "type": "AI_PROMPT_LAB",
           "order": 54,
           "blockData": {
@@ -6374,6 +6597,7 @@
           }
         },
         {
+          "key": "b-r3z0axitsy",
           "type": "TEXT",
           "order": 55,
           "blockData": {
@@ -6382,6 +6606,7 @@
           }
         },
         {
+          "key": "b-k4o32dhwh7",
           "type": "CLASSIFICATION",
           "order": 56,
           "blockData": {
@@ -6424,6 +6649,7 @@
           }
         },
         {
+          "key": "b-dxnlr6dryq",
           "type": "AI_PROMPT_LAB",
           "order": 57,
           "blockData": {
@@ -6439,6 +6665,7 @@
           }
         },
         {
+          "key": "b-0okyf0lcql",
           "type": "TEXT",
           "order": 58,
           "blockData": {
@@ -6447,6 +6674,7 @@
           }
         },
         {
+          "key": "b-4igitcf76s",
           "type": "SCENARIO",
           "order": 59,
           "blockData": {
@@ -6482,6 +6710,7 @@
           }
         },
         {
+          "key": "b-r2s476lj1g",
           "type": "PROJECT_STEP",
           "order": 60,
           "blockData": {
@@ -6519,6 +6748,7 @@
           }
         },
         {
+          "key": "b-0shamcn3mx",
           "type": "TEXT",
           "order": 61,
           "blockData": {
@@ -6527,6 +6757,7 @@
           }
         },
         {
+          "key": "b-veo0ir1bu6",
           "type": "SCENARIO",
           "order": 62,
           "blockData": {
@@ -6556,6 +6787,7 @@
           }
         },
         {
+          "key": "b-rp0cqfil60",
           "type": "PROJECT_STEP",
           "order": 63,
           "blockData": {
@@ -6593,6 +6825,7 @@
           }
         },
         {
+          "key": "b-i6beu3bwb4",
           "type": "TEXT",
           "order": 64,
           "blockData": {
@@ -6601,6 +6834,7 @@
           }
         },
         {
+          "key": "b-v4e7ww065z",
           "type": "SCENARIO",
           "order": 65,
           "blockData": {
@@ -6630,6 +6864,7 @@
           }
         },
         {
+          "key": "b-zj9xqvvdf2",
           "type": "PROJECT_STEP",
           "order": 66,
           "blockData": {
@@ -6667,6 +6902,7 @@
           }
         },
         {
+          "key": "b-974k17olet",
           "type": "EXAM",
           "order": 67,
           "blockData": {
@@ -6922,6 +7158,7 @@
           }
         },
         {
+          "key": "b-wd83na3up5",
           "type": "CHECKPOINT",
           "order": 68,
           "blockData": {
@@ -6950,6 +7187,7 @@
       "levelTitle": "Nivel 3: Ejecución, seguimiento y cierre",
       "blocks": [
         {
+          "key": "b-e5u1d563l2",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -6958,6 +7196,7 @@
           }
         },
         {
+          "key": "b-jr0t4r7bzh",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -6966,6 +7205,7 @@
           }
         },
         {
+          "key": "b-ilci2tpkve",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -6974,6 +7214,7 @@
           }
         },
         {
+          "key": "b-luqcilgpak",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -6982,6 +7223,7 @@
           }
         },
         {
+          "key": "b-0aw6zh8hsx",
           "type": "QUIZ",
           "order": 5,
           "blockData": {
@@ -7013,6 +7255,7 @@
           }
         },
         {
+          "key": "b-5k00g66oxg",
           "type": "TEXT",
           "order": 6,
           "blockData": {
@@ -7021,6 +7264,7 @@
           }
         },
         {
+          "key": "b-dy3lil1b7k",
           "type": "CLASSIFICATION",
           "order": 7,
           "blockData": {
@@ -7068,6 +7312,7 @@
           }
         },
         {
+          "key": "b-kdew7rfkce",
           "type": "TEXT",
           "order": 8,
           "blockData": {
@@ -7076,6 +7321,7 @@
           }
         },
         {
+          "key": "b-oeejltcvnc",
           "type": "TEXT",
           "order": 9,
           "blockData": {
@@ -7084,6 +7330,7 @@
           }
         },
         {
+          "key": "b-7x29oiodp4",
           "type": "QUIZ",
           "order": 10,
           "blockData": {
@@ -7115,6 +7362,7 @@
           }
         },
         {
+          "key": "b-yy4nkey1s2",
           "type": "TEXT",
           "order": 11,
           "blockData": {
@@ -7123,6 +7371,7 @@
           }
         },
         {
+          "key": "b-i208l1b1rb",
           "type": "AI_PROMPT_LAB",
           "order": 12,
           "blockData": {
@@ -7137,6 +7386,7 @@
           }
         },
         {
+          "key": "b-7a2f3apsgi",
           "type": "TEXT",
           "order": 13,
           "blockData": {
@@ -7145,6 +7395,7 @@
           }
         },
         {
+          "key": "b-aymu7w4g2z",
           "type": "QUIZ",
           "order": 14,
           "blockData": {
@@ -7176,6 +7427,7 @@
           }
         },
         {
+          "key": "b-js65nxojoi",
           "type": "TEXT",
           "order": 15,
           "blockData": {
@@ -7184,6 +7436,7 @@
           }
         },
         {
+          "key": "b-oofure6kfb",
           "type": "PROJECT_STEP",
           "order": 16,
           "blockData": {
@@ -7220,6 +7473,7 @@
           }
         },
         {
+          "key": "b-gozlmx2c66",
           "type": "TEXT",
           "order": 17,
           "blockData": {
@@ -7228,6 +7482,7 @@
           }
         },
         {
+          "key": "b-b7ab5xypb7",
           "type": "CHECKPOINT",
           "order": 18,
           "blockData": {
@@ -7244,6 +7499,7 @@
           }
         },
         {
+          "key": "b-uqioiw59za",
           "type": "EXAM",
           "order": 19,
           "blockData": {
@@ -7498,6 +7754,7 @@
           }
         },
         {
+          "key": "b-nfunosdysh",
           "type": "TEXT",
           "order": 20,
           "blockData": {
@@ -7514,6 +7771,7 @@
       "levelTitle": "Nivel 3: Ejecución, seguimiento y cierre",
       "blocks": [
         {
+          "key": "b-r1eg8t1ejh",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -7522,6 +7780,7 @@
           }
         },
         {
+          "key": "b-sg45n93e6c",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -7530,6 +7789,7 @@
           }
         },
         {
+          "key": "b-d18tws2bft",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -7538,6 +7798,7 @@
           }
         },
         {
+          "key": "b-5jkjii3hx9",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -7546,6 +7807,7 @@
           }
         },
         {
+          "key": "b-m72ji29j5r",
           "type": "CLASSIFICATION",
           "order": 5,
           "blockData": {
@@ -7593,6 +7855,7 @@
           }
         },
         {
+          "key": "b-apgrj3984z",
           "type": "TEXT",
           "order": 6,
           "blockData": {
@@ -7601,6 +7864,7 @@
           }
         },
         {
+          "key": "b-70jc0d484t",
           "type": "QUIZ",
           "order": 7,
           "blockData": {
@@ -7632,6 +7896,7 @@
           }
         },
         {
+          "key": "b-t5qgh5j179",
           "type": "TEXT",
           "order": 8,
           "blockData": {
@@ -7640,6 +7905,7 @@
           }
         },
         {
+          "key": "b-cekbwpxu06",
           "type": "PROJECT_STEP",
           "order": 9,
           "blockData": {
@@ -7676,6 +7942,7 @@
           }
         },
         {
+          "key": "b-8vujrj2yf0",
           "type": "TEXT",
           "order": 10,
           "blockData": {
@@ -7684,6 +7951,7 @@
           }
         },
         {
+          "key": "b-cnbla2asa0",
           "type": "AI_PROMPT_LAB",
           "order": 11,
           "blockData": {
@@ -7698,6 +7966,7 @@
           }
         },
         {
+          "key": "b-jh0er14zf3",
           "type": "TEXT",
           "order": 12,
           "blockData": {
@@ -7706,6 +7975,7 @@
           }
         },
         {
+          "key": "b-qs0qb9rlrj",
           "type": "PROJECT_STEP",
           "order": 13,
           "blockData": {
@@ -7742,6 +8012,7 @@
           }
         },
         {
+          "key": "b-hitci2tb4z",
           "type": "CHECKPOINT",
           "order": 14,
           "blockData": {
@@ -7758,6 +8029,7 @@
           }
         },
         {
+          "key": "b-1hlp24eye3",
           "type": "EXAM",
           "order": 15,
           "blockData": {
@@ -8012,6 +8284,7 @@
           }
         },
         {
+          "key": "b-d4333pa6xc",
           "type": "TEXT",
           "order": 16,
           "blockData": {
@@ -8020,6 +8293,7 @@
           }
         },
         {
+          "key": "b-dhb9n378yb",
           "type": "EXAM",
           "order": 17,
           "blockData": {
@@ -8668,6 +8942,7 @@
       "levelTitle": "Nivel 4: IA Generativa Aplicada",
       "blocks": [
         {
+          "key": "b-kt1vut93d0",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -8676,6 +8951,7 @@
           }
         },
         {
+          "key": "b-iafq0n9z9y",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -8684,6 +8960,7 @@
           }
         },
         {
+          "key": "b-cfdv5pwt0z",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -8692,6 +8969,7 @@
           }
         },
         {
+          "key": "b-s74nok5gy8",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -8700,6 +8978,7 @@
           }
         },
         {
+          "key": "b-6mym78mjdr",
           "type": "CLASSIFICATION",
           "order": 5,
           "blockData": {
@@ -8742,6 +9021,7 @@
           }
         },
         {
+          "key": "b-qtwz4uekis",
           "type": "AI_PROMPT_LAB",
           "order": 6,
           "blockData": {
@@ -8756,6 +9036,7 @@
           }
         },
         {
+          "key": "b-t3rws4e7yi",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -8764,6 +9045,7 @@
           }
         },
         {
+          "key": "b-e2272mxhsa",
           "type": "CLASSIFICATION",
           "order": 8,
           "blockData": {
@@ -8808,6 +9090,7 @@
           }
         },
         {
+          "key": "b-7i200b4dmx",
           "type": "AI_PROMPT_LAB",
           "order": 9,
           "blockData": {
@@ -8822,6 +9105,7 @@
           }
         },
         {
+          "key": "b-xo92se2ve7",
           "type": "TEXT",
           "order": 10,
           "blockData": {
@@ -8830,6 +9114,7 @@
           }
         },
         {
+          "key": "b-nzr6wnz9dq",
           "type": "QUIZ",
           "order": 11,
           "blockData": {
@@ -8865,6 +9150,7 @@
           }
         },
         {
+          "key": "b-1frsvsa9et",
           "type": "AI_PROMPT_LAB",
           "order": 12,
           "blockData": {
@@ -8878,6 +9164,7 @@
           }
         },
         {
+          "key": "b-77ycyotscc",
           "type": "TEXT",
           "order": 13,
           "blockData": {
@@ -8886,6 +9173,7 @@
           }
         },
         {
+          "key": "b-muutadg5bf",
           "type": "CLASSIFICATION",
           "order": 14,
           "blockData": {
@@ -8922,6 +9210,7 @@
           }
         },
         {
+          "key": "b-trogmxph1a",
           "type": "AI_PROMPT_LAB",
           "order": 15,
           "blockData": {
@@ -8935,6 +9224,7 @@
           }
         },
         {
+          "key": "b-ua8fxhuney",
           "type": "TEXT",
           "order": 16,
           "blockData": {
@@ -8943,6 +9233,7 @@
           }
         },
         {
+          "key": "b-w3f0g715tv",
           "type": "QUIZ",
           "order": 17,
           "blockData": {
@@ -8978,6 +9269,7 @@
           }
         },
         {
+          "key": "b-xz9linhliu",
           "type": "AI_PROMPT_LAB",
           "order": 18,
           "blockData": {
@@ -8991,6 +9283,7 @@
           }
         },
         {
+          "key": "b-showagns12",
           "type": "TEXT",
           "order": 19,
           "blockData": {
@@ -8999,6 +9292,7 @@
           }
         },
         {
+          "key": "b-591orbr5ls",
           "type": "QUIZ",
           "order": 20,
           "blockData": {
@@ -9034,6 +9328,7 @@
           }
         },
         {
+          "key": "b-7unogx2yge",
           "type": "AI_PROMPT_LAB",
           "order": 21,
           "blockData": {
@@ -9047,6 +9342,7 @@
           }
         },
         {
+          "key": "b-ks4w1c8jb4",
           "type": "TEXT",
           "order": 22,
           "blockData": {
@@ -9055,6 +9351,7 @@
           }
         },
         {
+          "key": "b-nhbg9fl9eg",
           "type": "CLASSIFICATION",
           "order": 23,
           "blockData": {
@@ -9093,6 +9390,7 @@
           }
         },
         {
+          "key": "b-v24mmuyjl0",
           "type": "AI_PROMPT_LAB",
           "order": 24,
           "blockData": {
@@ -9106,6 +9404,7 @@
           }
         },
         {
+          "key": "b-bhw5l13lzz",
           "type": "TEXT",
           "order": 25,
           "blockData": {
@@ -9114,6 +9413,7 @@
           }
         },
         {
+          "key": "b-bpxztcvhrr",
           "type": "CLASSIFICATION",
           "order": 26,
           "blockData": {
@@ -9150,6 +9450,7 @@
           }
         },
         {
+          "key": "b-qpwitvqz2r",
           "type": "AI_PROMPT_LAB",
           "order": 27,
           "blockData": {
@@ -9163,6 +9464,7 @@
           }
         },
         {
+          "key": "b-f9p7lbjlvf",
           "type": "TEXT",
           "order": 28,
           "blockData": {
@@ -9171,6 +9473,7 @@
           }
         },
         {
+          "key": "b-gv16ev1efc",
           "type": "QUIZ",
           "order": 29,
           "blockData": {
@@ -9206,6 +9509,7 @@
           }
         },
         {
+          "key": "b-f3rbdhegu9",
           "type": "AI_PROMPT_LAB",
           "order": 30,
           "blockData": {
@@ -9219,6 +9523,7 @@
           }
         },
         {
+          "key": "b-c197iihqck",
           "type": "TEXT",
           "order": 31,
           "blockData": {
@@ -9227,6 +9532,7 @@
           }
         },
         {
+          "key": "b-exdmd3xxc5",
           "type": "QUIZ",
           "order": 32,
           "blockData": {
@@ -9262,6 +9568,7 @@
           }
         },
         {
+          "key": "b-h3t0jmpg8d",
           "type": "AI_PROMPT_LAB",
           "order": 33,
           "blockData": {
@@ -9275,6 +9582,7 @@
           }
         },
         {
+          "key": "b-yf5gtgvnfl",
           "type": "TEXT",
           "order": 34,
           "blockData": {
@@ -9283,6 +9591,7 @@
           }
         },
         {
+          "key": "b-m3uwnpesu6",
           "type": "CLASSIFICATION",
           "order": 35,
           "blockData": {
@@ -9320,6 +9629,7 @@
           }
         },
         {
+          "key": "b-yp8ni1xrie",
           "type": "AI_PROMPT_LAB",
           "order": 36,
           "blockData": {
@@ -9333,6 +9643,7 @@
           }
         },
         {
+          "key": "b-fig9cjky6r",
           "type": "TEXT",
           "order": 37,
           "blockData": {
@@ -9341,6 +9652,7 @@
           }
         },
         {
+          "key": "b-j3px9ui7au",
           "type": "QUIZ",
           "order": 38,
           "blockData": {
@@ -9376,6 +9688,7 @@
           }
         },
         {
+          "key": "b-l7659ej5s7",
           "type": "AI_PROMPT_LAB",
           "order": 39,
           "blockData": {
@@ -9389,6 +9702,7 @@
           }
         },
         {
+          "key": "b-zlbxtmvjja",
           "type": "TEXT",
           "order": 40,
           "blockData": {
@@ -9397,6 +9711,7 @@
           }
         },
         {
+          "key": "b-iefg33g1er",
           "type": "CLASSIFICATION",
           "order": 41,
           "blockData": {
@@ -9439,6 +9754,7 @@
           }
         },
         {
+          "key": "b-gb7g02jluw",
           "type": "AI_PROMPT_LAB",
           "order": 42,
           "blockData": {
@@ -9452,6 +9768,7 @@
           }
         },
         {
+          "key": "b-i42e8dkd7b",
           "type": "TEXT",
           "order": 43,
           "blockData": {
@@ -9460,6 +9777,7 @@
           }
         },
         {
+          "key": "b-qpxr2rxxcq",
           "type": "CLASSIFICATION",
           "order": 44,
           "blockData": {
@@ -9506,6 +9824,7 @@
           }
         },
         {
+          "key": "b-5ndbcq8tju",
           "type": "AI_PROMPT_LAB",
           "order": 45,
           "blockData": {
@@ -9519,6 +9838,7 @@
           }
         },
         {
+          "key": "b-s9pkw9zldr",
           "type": "TEXT",
           "order": 46,
           "blockData": {
@@ -9527,6 +9847,7 @@
           }
         },
         {
+          "key": "b-vhiabelo5x",
           "type": "QUIZ",
           "order": 47,
           "blockData": {
@@ -9562,6 +9883,7 @@
           }
         },
         {
+          "key": "b-35az4r42z8",
           "type": "AI_PROMPT_LAB",
           "order": 48,
           "blockData": {
@@ -9575,6 +9897,7 @@
           }
         },
         {
+          "key": "b-3suz803w21",
           "type": "TEXT",
           "order": 49,
           "blockData": {
@@ -9583,6 +9906,7 @@
           }
         },
         {
+          "key": "b-9pawf4c9nn",
           "type": "QUIZ",
           "order": 50,
           "blockData": {
@@ -9618,6 +9942,7 @@
           }
         },
         {
+          "key": "b-cq5uuol94j",
           "type": "AI_PROMPT_LAB",
           "order": 51,
           "blockData": {
@@ -9631,6 +9956,7 @@
           }
         },
         {
+          "key": "b-gm10y4k2i1",
           "type": "TEXT",
           "order": 52,
           "blockData": {
@@ -9639,6 +9965,7 @@
           }
         },
         {
+          "key": "b-c5dc7hwk60",
           "type": "QUIZ",
           "order": 53,
           "blockData": {
@@ -9674,6 +10001,7 @@
           }
         },
         {
+          "key": "b-059vg7t1zh",
           "type": "AI_PROMPT_LAB",
           "order": 54,
           "blockData": {
@@ -9687,6 +10015,7 @@
           }
         },
         {
+          "key": "b-ue9l2loq2n",
           "type": "TEXT",
           "order": 55,
           "blockData": {
@@ -9695,6 +10024,7 @@
           }
         },
         {
+          "key": "b-gxj2b8t31j",
           "type": "CLASSIFICATION",
           "order": 56,
           "blockData": {
@@ -9733,6 +10063,7 @@
           }
         },
         {
+          "key": "b-5sw5ekwb1j",
           "type": "AI_PROMPT_LAB",
           "order": 57,
           "blockData": {
@@ -9746,6 +10077,7 @@
           }
         },
         {
+          "key": "b-x192cdye09",
           "type": "TEXT",
           "order": 58,
           "blockData": {
@@ -9754,6 +10086,7 @@
           }
         },
         {
+          "key": "b-dms3fr7iui",
           "type": "QUIZ",
           "order": 59,
           "blockData": {
@@ -9789,6 +10122,7 @@
           }
         },
         {
+          "key": "b-qr38so4kdf",
           "type": "AI_PROMPT_LAB",
           "order": 60,
           "blockData": {
@@ -9802,6 +10136,7 @@
           }
         },
         {
+          "key": "b-4v1b25ezyc",
           "type": "TEXT",
           "order": 61,
           "blockData": {
@@ -9810,6 +10145,7 @@
           }
         },
         {
+          "key": "b-4n1flssnmw",
           "type": "QUIZ",
           "order": 62,
           "blockData": {
@@ -9845,6 +10181,7 @@
           }
         },
         {
+          "key": "b-ryhg40j2sz",
           "type": "AI_PROMPT_LAB",
           "order": 63,
           "blockData": {
@@ -9858,6 +10195,7 @@
           }
         },
         {
+          "key": "b-whwoa55gvx",
           "type": "TEXT",
           "order": 64,
           "blockData": {
@@ -9866,6 +10204,7 @@
           }
         },
         {
+          "key": "b-zw3ttbt8gl",
           "type": "PROJECT_STEP",
           "order": 65,
           "blockData": {
@@ -9915,6 +10254,7 @@
           }
         },
         {
+          "key": "b-5w250l3b1w",
           "type": "AI_PROMPT_LAB",
           "order": 66,
           "blockData": {
@@ -9928,6 +10268,7 @@
           }
         },
         {
+          "key": "b-qykh8q0vd7",
           "type": "EXAM",
           "order": 67,
           "blockData": {
@@ -10182,6 +10523,7 @@
           }
         },
         {
+          "key": "b-o2mz6dzjdn",
           "type": "CHECKPOINT",
           "order": 68,
           "blockData": {
@@ -10207,6 +10549,7 @@
       "levelTitle": "Nivel 4: IA Generativa Aplicada",
       "blocks": [
         {
+          "key": "b-n00m1nersh",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -10215,6 +10558,7 @@
           }
         },
         {
+          "key": "b-vwwgodysr5",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -10223,6 +10567,7 @@
           }
         },
         {
+          "key": "b-f8o0uk2sfc",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -10231,6 +10576,7 @@
           }
         },
         {
+          "key": "b-93g96igigj",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -10239,6 +10585,7 @@
           }
         },
         {
+          "key": "b-z77lkktev6",
           "type": "PROJECT_STEP",
           "order": 5,
           "blockData": {
@@ -10288,6 +10635,7 @@
           }
         },
         {
+          "key": "b-kh9jbibw8r",
           "type": "AI_PROMPT_LAB",
           "order": 6,
           "blockData": {
@@ -10301,6 +10649,7 @@
           }
         },
         {
+          "key": "b-0k31yafjyx",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -10309,6 +10658,7 @@
           }
         },
         {
+          "key": "b-z0xot0rde6",
           "type": "PROJECT_STEP",
           "order": 8,
           "blockData": {
@@ -10358,6 +10708,7 @@
           }
         },
         {
+          "key": "b-szf2hprkul",
           "type": "AI_PROMPT_LAB",
           "order": 9,
           "blockData": {
@@ -10371,6 +10722,7 @@
           }
         },
         {
+          "key": "b-yeunyrttk9",
           "type": "TEXT",
           "order": 10,
           "blockData": {
@@ -10379,6 +10731,7 @@
           }
         },
         {
+          "key": "b-gi3eguiyyw",
           "type": "PROJECT_STEP",
           "order": 11,
           "blockData": {
@@ -10428,6 +10781,7 @@
           }
         },
         {
+          "key": "b-0qyda1wjen",
           "type": "AI_PROMPT_LAB",
           "order": 12,
           "blockData": {
@@ -10441,6 +10795,7 @@
           }
         },
         {
+          "key": "b-kc5so2cy4h",
           "type": "TEXT",
           "order": 13,
           "blockData": {
@@ -10449,6 +10804,7 @@
           }
         },
         {
+          "key": "b-uh0t00q6al",
           "type": "PROJECT_STEP",
           "order": 14,
           "blockData": {
@@ -10498,6 +10854,7 @@
           }
         },
         {
+          "key": "b-whygoxx81h",
           "type": "TEXT",
           "order": 15,
           "blockData": {
@@ -10506,6 +10863,7 @@
           }
         },
         {
+          "key": "b-s1usu9pl1r",
           "type": "EXAM",
           "order": 16,
           "blockData": {
@@ -10640,6 +10998,7 @@
           }
         },
         {
+          "key": "b-d0j0nwm4f1",
           "type": "CHECKPOINT",
           "order": 17,
           "blockData": {
@@ -10656,6 +11015,7 @@
           }
         },
         {
+          "key": "b-9e40p11e0i",
           "type": "EXAM",
           "order": 18,
           "blockData": {
@@ -11279,6 +11639,7 @@
       "levelTitle": "Nivel 5: Gobernanza y Proyecto Integrador",
       "blocks": [
         {
+          "key": "b-uvru98q80v",
           "type": "TEXT",
           "order": 1,
           "blockData": {
@@ -11287,6 +11648,7 @@
           }
         },
         {
+          "key": "b-v3jiwndqhs",
           "type": "TEXT",
           "order": 2,
           "blockData": {
@@ -11295,6 +11657,7 @@
           }
         },
         {
+          "key": "b-7ub2tuds90",
           "type": "TEXT",
           "order": 3,
           "blockData": {
@@ -11303,6 +11666,7 @@
           }
         },
         {
+          "key": "b-ao46b1mjz6",
           "type": "TEXT",
           "order": 4,
           "blockData": {
@@ -11311,6 +11675,7 @@
           }
         },
         {
+          "key": "b-6zk2vzmhb0",
           "type": "CLASSIFICATION",
           "order": 5,
           "blockData": {
@@ -11352,6 +11717,7 @@
           }
         },
         {
+          "key": "b-cicayxnrnu",
           "type": "AI_PROMPT_LAB",
           "order": 6,
           "blockData": {
@@ -11365,6 +11731,7 @@
           }
         },
         {
+          "key": "b-j97crx6qyj",
           "type": "TEXT",
           "order": 7,
           "blockData": {
@@ -11373,6 +11740,7 @@
           }
         },
         {
+          "key": "b-zfw4frjygq",
           "type": "QUIZ",
           "order": 8,
           "blockData": {
@@ -11408,6 +11776,7 @@
           }
         },
         {
+          "key": "b-96zh5hzelh",
           "type": "AI_PROMPT_LAB",
           "order": 9,
           "blockData": {
@@ -11421,6 +11790,7 @@
           }
         },
         {
+          "key": "b-lebu7ef6a3",
           "type": "TEXT",
           "order": 10,
           "blockData": {
@@ -11429,6 +11799,7 @@
           }
         },
         {
+          "key": "b-93ufkn3lap",
           "type": "CLASSIFICATION",
           "order": 11,
           "blockData": {
@@ -11473,6 +11844,7 @@
           }
         },
         {
+          "key": "b-mou9xzv23a",
           "type": "AI_PROMPT_LAB",
           "order": 12,
           "blockData": {
@@ -11486,6 +11858,7 @@
           }
         },
         {
+          "key": "b-zcgih4w41k",
           "type": "TEXT",
           "order": 13,
           "blockData": {
@@ -11494,6 +11867,7 @@
           }
         },
         {
+          "key": "b-sc3gox8ush",
           "type": "QUIZ",
           "order": 14,
           "blockData": {
@@ -11529,6 +11903,7 @@
           }
         },
         {
+          "key": "b-9louwf8ws3",
           "type": "TEXT",
           "order": 15,
           "blockData": {
@@ -11537,6 +11912,7 @@
           }
         },
         {
+          "key": "b-khd8k99m89",
           "type": "CLASSIFICATION",
           "order": 16,
           "blockData": {
@@ -11575,6 +11951,7 @@
           }
         },
         {
+          "key": "b-mds6odfpyh",
           "type": "TEXT",
           "order": 17,
           "blockData": {
@@ -11583,6 +11960,7 @@
           }
         },
         {
+          "key": "b-e2hzubhz15",
           "type": "CLASSIFICATION",
           "order": 18,
           "blockData": {
@@ -11627,6 +12005,7 @@
           }
         },
         {
+          "key": "b-vo3bm8ftoe",
           "type": "TEXT",
           "order": 19,
           "blockData": {
@@ -11635,6 +12014,7 @@
           }
         },
         {
+          "key": "b-jvwelboa6j",
           "type": "CLASSIFICATION",
           "order": 20,
           "blockData": {
@@ -11673,6 +12053,7 @@
           }
         },
         {
+          "key": "b-hyw6rgmmjc",
           "type": "TEXT",
           "order": 21,
           "blockData": {
@@ -11681,6 +12062,7 @@
           }
         },
         {
+          "key": "b-mq7l29ji8b",
           "type": "CLASSIFICATION",
           "order": 22,
           "blockData": {
@@ -11719,6 +12101,7 @@
           }
         },
         {
+          "key": "b-fkbrtg3kxg",
           "type": "TEXT",
           "order": 23,
           "blockData": {
@@ -11727,6 +12110,7 @@
           }
         },
         {
+          "key": "b-w0b2wpmril",
           "type": "CLASSIFICATION",
           "order": 24,
           "blockData": {
@@ -11769,6 +12153,7 @@
           }
         },
         {
+          "key": "b-62rj2dl9jx",
           "type": "TEXT",
           "order": 25,
           "blockData": {
@@ -11777,6 +12162,7 @@
           }
         },
         {
+          "key": "b-ufhspulepn",
           "type": "QUIZ",
           "order": 26,
           "blockData": {
@@ -11812,6 +12198,7 @@
           }
         },
         {
+          "key": "b-qkf337068i",
           "type": "TEXT",
           "order": 27,
           "blockData": {
@@ -11820,6 +12207,7 @@
           }
         },
         {
+          "key": "b-mun9ye60z2",
           "type": "QUIZ",
           "order": 28,
           "blockData": {
@@ -11855,6 +12243,7 @@
           }
         },
         {
+          "key": "b-pwsatcc5rb",
           "type": "TEXT",
           "order": 29,
           "blockData": {
@@ -11863,6 +12252,7 @@
           }
         },
         {
+          "key": "b-3nq9vuy36g",
           "type": "CLASSIFICATION",
           "order": 30,
           "blockData": {
@@ -11907,6 +12297,7 @@
           }
         },
         {
+          "key": "b-vqhkk07erv",
           "type": "TEXT",
           "order": 31,
           "blockData": {
@@ -11915,6 +12306,7 @@
           }
         },
         {
+          "key": "b-50jiz4cr9d",
           "type": "CLASSIFICATION",
           "order": 32,
           "blockData": {
@@ -11971,6 +12363,7 @@
           }
         },
         {
+          "key": "b-sytynt5kmu",
           "type": "TEXT",
           "order": 33,
           "blockData": {
@@ -11979,6 +12372,7 @@
           }
         },
         {
+          "key": "b-rjzm6mu4is",
           "type": "CLASSIFICATION",
           "order": 34,
           "blockData": {
@@ -12021,6 +12415,7 @@
           }
         },
         {
+          "key": "b-oht6b7t97a",
           "type": "AI_PROMPT_LAB",
           "order": 35,
           "blockData": {
@@ -12034,6 +12429,7 @@
           }
         },
         {
+          "key": "b-b6tpbqgcr7",
           "type": "TEXT",
           "order": 36,
           "blockData": {
@@ -12042,6 +12438,7 @@
           }
         },
         {
+          "key": "b-r8crwerede",
           "type": "QUIZ",
           "order": 37,
           "blockData": {
@@ -12077,6 +12474,7 @@
           }
         },
         {
+          "key": "b-x9somn8ave",
           "type": "TEXT",
           "order": 38,
           "blockData": {
@@ -12085,6 +12483,7 @@
           }
         },
         {
+          "key": "b-340edmbiwn",
           "type": "CLASSIFICATION",
           "order": 39,
           "blockData": {
@@ -12123,6 +12522,7 @@
           }
         },
         {
+          "key": "b-osigsv4da2",
           "type": "TEXT",
           "order": 40,
           "blockData": {
@@ -12131,6 +12531,7 @@
           }
         },
         {
+          "key": "b-pbiuj0hpv8",
           "type": "QUIZ",
           "order": 41,
           "blockData": {
@@ -12166,6 +12567,7 @@
           }
         },
         {
+          "key": "b-se219y7nl9",
           "type": "TEXT",
           "order": 42,
           "blockData": {
@@ -12174,6 +12576,7 @@
           }
         },
         {
+          "key": "b-ygyo39soqj",
           "type": "QUIZ",
           "order": 43,
           "blockData": {
@@ -12209,6 +12612,7 @@
           }
         },
         {
+          "key": "b-lnlgh0igqs",
           "type": "AI_PROMPT_LAB",
           "order": 44,
           "blockData": {
@@ -12222,6 +12626,7 @@
           }
         },
         {
+          "key": "b-njizt9s8ly",
           "type": "TEXT",
           "order": 45,
           "blockData": {
@@ -12230,6 +12635,7 @@
           }
         },
         {
+          "key": "b-3f7bxjnt7q",
           "type": "QUIZ",
           "order": 46,
           "blockData": {
@@ -12265,6 +12671,7 @@
           }
         },
         {
+          "key": "b-6zy18mmqxl",
           "type": "TEXT",
           "order": 47,
           "blockData": {
@@ -12273,6 +12680,7 @@
           }
         },
         {
+          "key": "b-vor1zzf2rj",
           "type": "QUIZ",
           "order": 48,
           "blockData": {
@@ -12308,6 +12716,7 @@
           }
         },
         {
+          "key": "b-ci5eh4027q",
           "type": "TEXT",
           "order": 49,
           "blockData": {
@@ -12316,6 +12725,7 @@
           }
         },
         {
+          "key": "b-rppscdfyw3",
           "type": "CLASSIFICATION",
           "order": 50,
           "blockData": {
@@ -12354,6 +12764,7 @@
           }
         },
         {
+          "key": "b-pfghoep72v",
           "type": "TEXT",
           "order": 51,
           "blockData": {
@@ -12362,6 +12773,7 @@
           }
         },
         {
+          "key": "b-8fmpso3okf",
           "type": "QUIZ",
           "order": 52,
           "blockData": {
@@ -12397,6 +12809,7 @@
           }
         },
         {
+          "key": "b-j07ggvdw07",
           "type": "TEXT",
           "order": 53,
           "blockData": {
@@ -12405,6 +12818,7 @@
           }
         },
         {
+          "key": "b-bn5012jwda",
           "type": "QUIZ",
           "order": 54,
           "blockData": {
@@ -12440,6 +12854,7 @@
           }
         },
         {
+          "key": "b-exhv4ty0h8",
           "type": "TEXT",
           "order": 55,
           "blockData": {
@@ -12448,6 +12863,7 @@
           }
         },
         {
+          "key": "b-rmfykosemv",
           "type": "PROJECT_STEP",
           "order": 56,
           "blockData": {
@@ -12497,6 +12913,7 @@
           }
         },
         {
+          "key": "b-svse81hmgk",
           "type": "AI_PROMPT_LAB",
           "order": 57,
           "blockData": {
@@ -12510,6 +12927,7 @@
           }
         },
         {
+          "key": "b-82y1x6olv1",
           "type": "EXAM",
           "order": 58,
           "blockData": {
@@ -12644,6 +13062,7 @@
           }
         },
         {
+          "key": "b-0wavj4wx3l",
           "type": "CHECKPOINT",
           "order": 59,
           "blockData": {

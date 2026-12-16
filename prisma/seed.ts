@@ -10,14 +10,14 @@ import { prisma } from '../src/lib/prisma'
 import { blockTypeSchema, parseBlockData } from '../src/types/content-blocks'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const COURSE_SEED_PATH = path.join(
-  __dirname,
-  '../content/seeds/ia-gestion-proyectos.json',
-)
+// Permite apuntar a una copia del seed (p. ej. para pruebas) con SEED_FILE_PATH=...
+const COURSE_SEED_PATH =
+  process.env.SEED_FILE_PATH ?? path.join(__dirname, '../content/seeds/ia-gestion-proyectos.json')
 
 const PASSWORD = 'password123'
 
 type SeedBlock = {
+  key?: string
   type: string
   order: number
   blockData: unknown
@@ -348,92 +348,151 @@ async function seedPayloadAdmin(payload: Awaited<ReturnType<typeof import('paylo
   console.log('Payload: admin user created (admin@ova.test)')
 }
 
+type PayloadClient = Awaited<ReturnType<typeof import('payload').getPayload>>
+type ExistingBlock = { id: string | number; key?: string | null; type: string; order: number }
+
+/**
+ * Sincroniza el contenido del seed con Payload SIN borrar el progreso de los estudiantes:
+ * - Curso por `slug`, módulos por `order` y bloques por `key` se actualizan o crean.
+ * - Lo que ya no está en el seed se elimina (el progreso huérfano se conserva pero deja de contar).
+ * - Bloques antiguos sin `key` se adoptan por (módulo, order, tipo) y su progreso,
+ *   guardado con el id de Payload, se migra a la nueva clave.
+ */
 async function seedPayloadCourse(seed: CourseSeed) {
   enableNonInteractiveMode()
 
   const { getPayload } = await import('payload')
   const config = (await import('../payload.config.js')).default
-  const payload = await getPayload({ config })
+  const payload: PayloadClient = await getPayload({ config })
 
   await seedPayloadAdmin(payload)
 
-  const existing = await payload.find({
-    collection: 'courses',
-    where: { slug: { equals: seed.course.slug } },
-    limit: 1,
-  })
-
-  if (existing.docs.length > 0) {
-    console.log(`Payload: course "${seed.course.slug}" exists — deleting old modules and blocks to update...`)
-    await prisma.userProgress.deleteMany({
-      where: { courseSlug: seed.course.slug },
-    })
-    const oldModules = await payload.find({
-      collection: 'modules',
-      where: { course: { equals: existing.docs[0].id } },
-      limit: 100,
-    })
-    for (const mod of oldModules.docs) {
-      await payload.delete({
-        collection: 'blocks',
-        where: { module: { equals: mod.id } },
-      })
-      await payload.delete({
-        collection: 'modules',
-        id: mod.id,
-      })
+  for (const mod of seed.modules) {
+    for (const block of mod.blocks) {
+      if (!block.key) {
+        throw new Error(
+          `Módulo ${mod.order}, bloque ${block.order} sin "key". Ejecuta: npx tsx scripts/assign-block-keys.ts`,
+        )
+      }
     }
-    await payload.delete({
-      collection: 'courses',
-      id: existing.docs[0].id,
-    })
   }
 
-  const course = await payload.create({
-    collection: 'courses',
-    data: {
-      title: seed.course.title,
-      slug: seed.course.slug,
-      description: seed.course.description,
-    },
-    overrideAccess: true,
-  })
+  const courseData = {
+    title: seed.course.title,
+    slug: seed.course.slug,
+    description: seed.course.description,
+  }
+  const existingCourse = (
+    await payload.find({
+      collection: 'courses',
+      where: { slug: { equals: seed.course.slug } },
+      limit: 1,
+      depth: 0,
+    })
+  ).docs[0]
+  const course = existingCourse
+    ? await payload.update({ collection: 'courses', id: existingCourse.id, data: courseData, overrideAccess: true })
+    : await payload.create({ collection: 'courses', data: courseData, overrideAccess: true })
 
-  let blockCount = 0
+  const existingModules = (
+    await payload.find({
+      collection: 'modules',
+      where: { course: { equals: course.id } },
+      depth: 0,
+      pagination: false,
+    })
+  ).docs
+  const modulesByOrder = new Map(existingModules.map((m) => [m.order, m]))
+
+  const existingBlocks = existingModules.length
+    ? ((
+        await payload.find({
+          collection: 'blocks',
+          where: { module: { in: existingModules.map((m) => m.id) } },
+          depth: 0,
+          pagination: false,
+        })
+      ).docs as unknown as (ExistingBlock & { module: string | number })[])
+    : []
+  const blocksByKey = new Map(existingBlocks.filter((b) => b.key).map((b) => [b.key as string, b]))
+  const legacyBlocks = existingBlocks.filter((b) => !b.key)
+
+  const stats = { created: 0, updated: 0, adopted: 0, deleted: 0, progressMigrated: 0 }
+  const keptBlockIds = new Set<string>()
+  const keptModuleIds = new Set<string>()
 
   for (const moduleSeed of seed.modules) {
-    const moduleDoc = await payload.create({
-      collection: 'modules',
-      data: {
-        title: moduleSeed.title,
-        order: moduleSeed.order,
-        level: moduleSeed.level ?? 1,
-        levelTitle: moduleSeed.levelTitle ?? 'Nivel 1: Comprensión del proyecto tecnológico',
-        course: course.id,
-      },
-      overrideAccess: true,
-    })
+    const moduleData = {
+      title: moduleSeed.title,
+      order: moduleSeed.order,
+      level: moduleSeed.level ?? 1,
+      levelTitle: moduleSeed.levelTitle ?? 'Nivel 1: Comprensión del proyecto tecnológico',
+      course: course.id,
+    }
+    const existingModule = modulesByOrder.get(moduleSeed.order)
+    const moduleDoc = existingModule
+      ? await payload.update({ collection: 'modules', id: existingModule.id, data: moduleData, overrideAccess: true })
+      : await payload.create({ collection: 'modules', data: moduleData, overrideAccess: true })
+    keptModuleIds.add(String(moduleDoc.id))
 
     for (const blockSeed of moduleSeed.blocks) {
+      const key = blockSeed.key as string
       const type = blockTypeSchema.parse(blockSeed.type)
       const blockData = parseBlockData(type, blockSeed.blockData)
+      const data = { key, type, order: blockSeed.order, blockData, module: moduleDoc.id }
 
-      await payload.create({
-        collection: 'blocks',
-        data: {
-          type,
-          order: blockSeed.order,
-          blockData,
-          module: moduleDoc.id,
-        },
-        overrideAccess: true,
-      })
-      blockCount++
+      let target: ExistingBlock | undefined = blocksByKey.get(key)
+      let adopted = false
+      if (!target && existingModule) {
+        const index = legacyBlocks.findIndex(
+          (b) =>
+            String(b.module) === String(existingModule.id) &&
+            b.order === blockSeed.order &&
+            b.type === type,
+        )
+        if (index >= 0) {
+          target = legacyBlocks.splice(index, 1)[0]
+          adopted = true
+        }
+      }
+
+      if (target) {
+        await payload.update({ collection: 'blocks', id: target.id, data, overrideAccess: true })
+        keptBlockIds.add(String(target.id))
+        if (adopted) {
+          stats.adopted++
+          const { count } = await prisma.userProgress.updateMany({
+            where: { blockId: String(target.id), courseSlug: seed.course.slug },
+            data: { blockId: key },
+          })
+          stats.progressMigrated += count
+        } else {
+          stats.updated++
+        }
+      } else {
+        const created = await payload.create({ collection: 'blocks', data, overrideAccess: true })
+        keptBlockIds.add(String(created.id))
+        stats.created++
+      }
+    }
+  }
+
+  for (const block of existingBlocks) {
+    if (!keptBlockIds.has(String(block.id))) {
+      await payload.delete({ collection: 'blocks', id: block.id, overrideAccess: true })
+      stats.deleted++
+    }
+  }
+  for (const mod of existingModules) {
+    if (!keptModuleIds.has(String(mod.id))) {
+      await payload.delete({ collection: 'modules', id: mod.id, overrideAccess: true })
     }
   }
 
   console.log(
-    `Payload: course "${seed.course.slug}" — ${seed.modules.length} modules, ${blockCount} blocks`,
+    `Payload: course "${seed.course.slug}" — ${seed.modules.length} modules · blocks: ` +
+      `${stats.created} created, ${stats.updated} updated, ${stats.adopted} adopted, ${stats.deleted} deleted · ` +
+      `${stats.progressMigrated} progress rows migrated to stable keys`,
   )
 
   await payload.db?.destroy?.()
