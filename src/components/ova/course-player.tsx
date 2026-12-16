@@ -17,6 +17,7 @@ import {
   HelpCircle,
   Layers,
   ListChecks,
+  Lock,
   Menu,
   RotateCw,
   Sparkles,
@@ -138,13 +139,41 @@ function formatModuleTitle(title: string): string {
   return title.replace(/^m[óo]dulo\s*\d+[\.\s\-:]*/i, '').trim()
 }
 
+function isReviewableTextBlock(data: TextBlockData): boolean {
+  const heading = (data.heading ?? '').trim().toLowerCase()
+  const content = data.content.trim().toLowerCase()
+  if (
+    heading.includes('mapa') ||
+    heading.includes('presentación') ||
+    heading.includes('objetivos') ||
+    heading.includes('competencias') ||
+    heading.includes('ruta de aprendizaje') ||
+    heading.includes('gamificación') ||
+    heading.includes('evaluación diagnóstica') ||
+    heading.includes('bienvenido')
+  ) {
+    return false
+  }
+  if (
+    (content.includes('→') && content.split('→').length >= 3) ||
+    content.includes('mapa del módulo') ||
+    content.startsWith('**duración estimada:**')
+  ) {
+    return false
+  }
+  return true
+}
+
 function flashcardForBlock(block: CourseBlock, moduleTitle: string): Flashcard | null {
   switch (block.type) {
     case 'TEXT': {
+      if (block.progress?.status !== 'COMPLETED') return null
       const data = block.blockData as TextBlockData
+      if (!isReviewableTextBlock(data)) return null
       return { id: block.id, kind: 'concept', front: data.heading || moduleTitle, back: data.content }
     }
     case 'CHECKPOINT': {
+      if (block.progress?.status !== 'COMPLETED') return null
       const data = block.blockData as CheckpointBlockData
       return {
         id: block.id,
@@ -244,6 +273,14 @@ export function CoursePlayer({
 
   const flatBlocks = useMemo(() => modules.flatMap((m) => m.blocks), [modules])
 
+  const unlockedBlockIds = useMemo(() => {
+    const firstBlockingIndex = flatBlocks.findIndex(
+      (b) => b.type !== 'TEXT' && b.progress?.status !== 'COMPLETED',
+    )
+    const limit = firstBlockingIndex === -1 ? flatBlocks.length - 1 : firstBlockingIndex
+    return new Set(flatBlocks.slice(0, limit + 1).map((b) => b.id))
+  }, [flatBlocks])
+
   const flashcards = useMemo(
     () =>
       modules.flatMap((courseModule) =>
@@ -303,7 +340,15 @@ export function CoursePlayer({
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
 
   function selectBlock(blockId: string | undefined) {
-    if (!blockId) return
+    if (!blockId || !unlockedBlockIds.has(blockId)) return
+    if (
+      selectedBlock &&
+      selectedBlock.id !== blockId &&
+      selectedBlock.type === 'TEXT' &&
+      selectedBlock.progress?.status !== 'COMPLETED'
+    ) {
+      handleComplete(selectedBlock)
+    }
     setSelectedBlockId(blockId)
     setView('lessons')
     setMobileNavOpen(false)
@@ -323,6 +368,7 @@ export function CoursePlayer({
       const completed = lvlBlocks.filter((b) => b.progress?.status === 'COMPLETED').length
       const total = lvlBlocks.length
       const percent = total > 0 ? Math.round((completed / total) * 100) : 0
+      const unlocked = lvlBlocks.some((b) => unlockedBlockIds.has(b.id))
       return {
         level: lvl,
         modules: lvlModules,
@@ -330,10 +376,11 @@ export function CoursePlayer({
         completed,
         total,
         percent,
+        unlocked,
         meta: LEVEL_METADATA[lvl],
       }
     })
-  }, [modules])
+  }, [modules, unlockedBlockIds])
 
   const currentLevelData = useMemo(() => {
     return levelsData.find((l) => l.level === selectedLevel) ?? levelsData[0]
@@ -749,27 +796,39 @@ export function CoursePlayer({
                   <button
                     key={lvl.level}
                     type="button"
+                    disabled={!lvl.unlocked}
                     onClick={() => {
+                      if (!lvl.unlocked) return
                       setSelectedLevel(lvl.level)
                       const firstBlock =
-                        lvl.blocks.find((b) => b.progress?.status !== 'COMPLETED') ?? lvl.blocks[0]
+                        lvl.blocks.find(
+                          (b) => unlockedBlockIds.has(b.id) && b.progress?.status !== 'COMPLETED',
+                        ) ?? lvl.blocks.find((b) => unlockedBlockIds.has(b.id))
                       if (firstBlock && currentModule?.level !== lvl.level) {
                         selectBlock(firstBlock.id)
                       }
                     }}
-                    title={`${lvl.meta.short}: ${lvl.meta.fullName} (${lvl.completed}/${lvl.total} completadas)`}
+                    title={
+                      lvl.unlocked
+                        ? `${lvl.meta.short}: ${lvl.meta.fullName} (${lvl.completed}/${lvl.total} completadas)`
+                        : `${lvl.meta.short}: ${lvl.meta.fullName} (Bloqueado: completa el nivel anterior)`
+                    }
                     className={cn(
                       'group relative flex flex-col items-center justify-center rounded-lg py-2 px-1 text-center transition-all',
-                      isSelected
-                        ? 'bg-background text-foreground shadow-xs border font-bold ring-1 ring-border'
-                        : 'text-muted-foreground hover:bg-muted/60 hover:text-foreground font-medium',
+                      !lvl.unlocked
+                        ? 'cursor-not-allowed opacity-45 text-muted-foreground'
+                        : isSelected
+                          ? 'bg-background text-foreground shadow-xs border font-bold ring-1 ring-border'
+                          : 'text-muted-foreground hover:bg-muted/60 hover:text-foreground font-medium',
                     )}
                   >
                     <span className={cn('text-xs font-black transition-colors', lvl.meta.color)}>
                       {lvl.meta.short}
                     </span>
                     <span className="mt-0.5 flex items-center justify-center text-[10px]">
-                      {isDone ? (
+                      {!lvl.unlocked ? (
+                        <Lock className="h-3 w-3 text-muted-foreground/70" />
+                      ) : isDone ? (
                         <CheckCircle2 className="h-3 w-3 text-emerald-500" />
                       ) : (
                         <span className="text-[10px] text-muted-foreground/80 font-medium">
@@ -829,17 +888,27 @@ export function CoursePlayer({
                   </button>
                   <button
                     type="button"
-                    disabled={selectedLevel >= 5}
+                    disabled={
+                      selectedLevel >= 5 ||
+                      !(levelsData.find((l) => l.level === selectedLevel + 1)?.unlocked ?? false)
+                    }
                     onClick={() => {
                       const nextLvl = Math.min(5, selectedLevel + 1)
-                      setSelectedLevel(nextLvl)
                       const target = levelsData.find((l) => l.level === nextLvl)
+                      if (!target?.unlocked) return
+                      setSelectedLevel(nextLvl)
                       const firstBlock =
-                        target?.blocks.find((b) => b.progress?.status !== 'COMPLETED') ?? target?.blocks[0]
+                        target.blocks.find(
+                          (b) => unlockedBlockIds.has(b.id) && b.progress?.status !== 'COMPLETED',
+                        ) ?? target.blocks.find((b) => unlockedBlockIds.has(b.id))
                       if (firstBlock) selectBlock(firstBlock.id)
                     }}
-                    className="flex h-5 w-5 items-center justify-center rounded hover:bg-background/80 text-muted-foreground hover:text-foreground disabled:opacity-25"
-                    title="Siguiente nivel"
+                    className="flex h-5 w-5 items-center justify-center rounded hover:bg-background/80 text-muted-foreground hover:text-foreground disabled:opacity-25 disabled:cursor-not-allowed"
+                    title={
+                      levelsData.find((l) => l.level === selectedLevel + 1)?.unlocked
+                        ? 'Siguiente nivel'
+                        : 'Completa el nivel actual para desbloquear'
+                    }
                   >
                     <ChevronRight className="h-3.5 w-3.5" />
                   </button>
@@ -939,17 +1008,26 @@ export function CoursePlayer({
                       const Icon = BLOCK_ICONS[block.type]
                       const isSelected = block.id === selectedBlock.id
                       const isCompleted = block.progress?.status === 'COMPLETED'
+                      const isUnlocked = unlockedBlockIds.has(block.id)
 
                       return (
                         <button
                           key={block.id}
                           type="button"
+                          disabled={!isUnlocked}
                           onClick={() => selectBlock(block.id)}
+                          title={
+                            !isUnlocked
+                              ? 'Completa las lecciones anteriores para desbloquear'
+                              : undefined
+                          }
                           className={cn(
                             'flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-left text-sm transition-all',
-                            isSelected
-                              ? 'bg-primary font-medium text-primary-foreground shadow-sm'
-                              : 'text-muted-foreground hover:bg-muted hover:text-foreground',
+                            !isUnlocked
+                              ? 'cursor-not-allowed text-muted-foreground/50 opacity-60'
+                              : isSelected
+                                ? 'bg-primary font-medium text-primary-foreground shadow-sm'
+                                : 'text-muted-foreground hover:bg-muted hover:text-foreground',
                           )}
                         >
                           {isCompleted ? (
@@ -961,6 +1039,8 @@ export function CoursePlayer({
                                   : 'text-emerald-600 dark:text-emerald-400',
                               )}
                             />
+                          ) : !isUnlocked ? (
+                            <Lock className="h-4 w-4 shrink-0" />
                           ) : (
                             <Icon className="h-4 w-4 shrink-0" />
                           )}
@@ -1038,7 +1118,7 @@ export function CoursePlayer({
                 onOpenBitacora={() => setBitacoraOpen(true)}
               />
 
-              <div className="mt-8 flex items-center justify-between border-t pt-6">
+              <div className="mt-8 flex items-center justify-between gap-3 border-t pt-6">
                 <Button
                   variant="outline"
                   onClick={() => selectBlock(flatBlocks[currentIndex - 1]?.id)}
@@ -1047,9 +1127,29 @@ export function CoursePlayer({
                   <ChevronLeft className="mr-1 h-4 w-4" />
                   Anterior
                 </Button>
+                {currentIndex < flatBlocks.length - 1 &&
+                  selectedBlock.type !== 'TEXT' &&
+                  selectedBlock.progress?.status !== 'COMPLETED' && (
+                    <span className="flex items-center gap-1.5 text-center text-xs font-medium text-muted-foreground">
+                      <Lock className="h-3.5 w-3.5 shrink-0" />
+                      <span className="hidden sm:inline">
+                        Completa esta actividad para avanzar
+                      </span>
+                    </span>
+                  )}
                 <Button
                   onClick={() => selectBlock(flatBlocks[currentIndex + 1]?.id)}
-                  disabled={currentIndex >= flatBlocks.length - 1}
+                  disabled={
+                    currentIndex >= flatBlocks.length - 1 ||
+                    (selectedBlock.type !== 'TEXT' && selectedBlock.progress?.status !== 'COMPLETED')
+                  }
+                  title={
+                    currentIndex < flatBlocks.length - 1 &&
+                    selectedBlock.type !== 'TEXT' &&
+                    selectedBlock.progress?.status !== 'COMPLETED'
+                      ? 'Completa esta actividad para desbloquear la siguiente'
+                      : undefined
+                  }
                 >
                   Siguiente
                   <ChevronRight className="ml-1 h-4 w-4" />

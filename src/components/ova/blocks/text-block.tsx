@@ -2,7 +2,6 @@
 
 import { BookOpen, CheckCircle2, Compass } from 'lucide-react'
 
-import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader } from '@/components/ui/card'
 import type { TextBlockData } from '@/types/content-blocks'
 import { FormattedText } from '../formatted-text'
@@ -24,8 +23,6 @@ function cleanContentTitle(content: string, heading?: string): string {
 export function TextBlock({
   data,
   completed,
-  pending,
-  onComplete,
 }: {
   data: TextBlockData
   completed: boolean
@@ -83,15 +80,11 @@ export function TextBlock({
           <FormattedText content={cleanedContent} />
         )}
 
-        {completed ? (
+        {completed && (
           <div className="flex items-center gap-2 text-sm font-medium text-emerald-600 dark:text-emerald-400">
             <CheckCircle2 className="h-4 w-4" />
-            Lección completada
+            Lección leída
           </div>
-        ) : (
-          <Button onClick={onComplete} disabled={pending}>
-            {pending ? 'Guardando…' : 'Marcar como completado'}
-          </Button>
         )}
       </CardContent>
     </Card>

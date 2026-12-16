@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight, RotateCw } from 'lucide-react'
 
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
+import { FormattedText, renderInlineFormatted } from './formatted-text'
 
 export type Flashcard = { id: string; kind: 'concept' | 'question'; front: string; back: string }
 
@@ -42,9 +43,9 @@ export function FlashcardDeck({ cards }: { cards: Flashcard[] }) {
 
       <Card
         onClick={() => setFlipped((f) => !f)}
-        className="flex min-h-64 cursor-pointer items-center justify-center p-8 text-center transition-colors hover:bg-muted/30"
+        className="flex min-h-64 max-h-[60vh] cursor-pointer flex-col justify-center overflow-y-auto p-6 sm:p-8 transition-colors hover:bg-muted/30"
       >
-        <CardContent className="flex flex-col items-center justify-center gap-3 p-0">
+        <CardContent className="flex w-full flex-col items-center justify-center gap-3 p-0">
           <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
             {card.kind === 'question'
               ? flipped
@@ -54,9 +55,15 @@ export function FlashcardDeck({ cards }: { cards: Flashcard[] }) {
                 ? 'Repaso'
                 : 'Concepto'}
           </span>
-          <p className="whitespace-pre-line text-lg font-medium leading-relaxed">
-            {flipped ? card.back : card.front}
-          </p>
+          {flipped ? (
+            <div className="w-full text-left">
+              <FormattedText content={card.back} />
+            </div>
+          ) : (
+            <p className="whitespace-pre-line text-center text-lg font-medium leading-relaxed">
+              {renderInlineFormatted(card.front)}
+            </p>
+          )}
         </CardContent>
       </Card>
 
