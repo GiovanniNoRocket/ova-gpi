@@ -40,3 +40,5 @@ yarn-error.log*
 
 # payload generated
 src/payload-types.ts
+backups/
+docs/
