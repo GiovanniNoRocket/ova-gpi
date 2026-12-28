@@ -65,8 +65,8 @@ export async function loginAction(
     throw error
   }
 
-  const user = await prisma.user.findUnique({
-    where: { email: parsed.data.email },
+  const user = await prisma.user.findFirst({
+    where: { email: { equals: parsed.data.email, mode: 'insensitive' } },
     select: { role: true },
   })
 
@@ -107,8 +107,8 @@ export async function registerTeacherAction(
     return { fieldErrors: parsed.error.flatten().fieldErrors }
   }
 
-  const existing = await prisma.user.findUnique({
-    where: { email: parsed.data.email },
+  const existing = await prisma.user.findFirst({
+    where: { email: { equals: parsed.data.email, mode: 'insensitive' } },
   })
   if (existing) {
     return { error: 'Ya existe una cuenta con este email' }
@@ -151,8 +151,8 @@ export async function registerStudentAction(
     return { fieldErrors: parsed.error.flatten().fieldErrors }
   }
 
-  const existing = await prisma.user.findUnique({
-    where: { email: parsed.data.email },
+  const existing = await prisma.user.findFirst({
+    where: { email: { equals: parsed.data.email, mode: 'insensitive' } },
   })
   if (existing) {
     return { error: 'Ya existe una cuenta con este email' }
